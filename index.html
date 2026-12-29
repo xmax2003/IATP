@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IATP</title>
+<meta name="description" content="L'IA pour ton business, le temps d'un trajet : actus, notions, idée à tester et petits jeux de code, chaque matin.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="icon" href="icones/icone-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="IATP">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d13" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0d13);--ink:light-dark(#0b1f5c,#f4f7ff);--soft:light-dark(#4b5880,#b7c1d6);--rose:light-dark(#eceae4,#141a2a);--line:light-dark(#d8d6cf,#343c50);--rail:light-dark(#0f3aa6,#7fa4ff);--jaune:#ffc400;--prune:#0b1f5c;--ok:light-dark(#0b6b57,#7fe0c4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Figtree,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,44px);font-weight:800}h3{font-size:23px;font-weight:600}p{margin:0}
+a{color:inherit;text-underline-offset:3px}
+button,select,input,textarea{font:inherit;color:inherit}
+button,.btn{min-height:46px;border:0;border-radius:10px;padding:10px 20px;font-weight:700;cursor:pointer;background:var(--ink);color:var(--bg);text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button.plain{background:none;color:inherit;border:2px solid var(--line)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--rail);outline-offset:3px}
+.in{width:min(1140px,100% - 36px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));margin-inline:auto}
+pre,code,textarea{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:14px}
+pre{margin:0;overflow-x:auto}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.mur{background:#b9bab6 url(img/mur.webp) center/auto 170%;padding:clamp(34px,6vw,64px) 0;margin-bottom:clamp(34px,5vw,60px);border-bottom:14px solid #0b2f94;box-shadow:inset 0 -18px 24px -20px #0008,inset 0 18px 26px -20px #0006}
+.mi{width:min(1140px,100% - 36px);margin-inline:auto}
+.plq{position:relative;display:inline-block;overflow:hidden;color:#fff;background:linear-gradient(168deg,#2e5fd0,#0f3aa6 38%,#0a2b86);border-radius:9px;padding:clamp(15px,2.4vw,26px) clamp(26px,5vw,62px);font:800 clamp(34px,6.4vw,68px)/1 Figtree,sans-serif;letter-spacing:-.025em;box-shadow:inset 0 0 0 5px #0f3aa6,inset 0 0 0 8px #fff,0 0 0 3px #e9ebee,0 2px 3px 3px #0006,0 16px 26px #0007;text-shadow:0 1px 1px #0005}
+.plq::after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,#fff0 30%,#ffffff2e 40%,#ffffff12 47%,#fff0 48%);pointer-events:none}
+</style>
+</head>
+<body>
+
+<div id="accueil">
+<style>
+.hero{position:relative;min-height:100vh;min-height:100svh;background:#07090f;color:#fff;overflow:hidden;display:flex}
+.hero .scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 40%;animation:quai 14s cubic-bezier(.2,.6,.2,1) both;transform-origin:42% 45%}@keyframes quai{from{transform:scale(1.14)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#05070dcc,#05070d00 24%,#05070d00 40%,#05070dd0 68%,#05070d)}
+.hero>.in{position:relative;z-index:1;display:flex;flex-direction:column;padding-block:calc(18px + env(safe-area-inset-top,0px)) calc(clamp(26px,5vw,56px) + env(safe-area-inset-bottom,0px))}
+.hero nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:auto}
+.hero nav>a:last-child{font-weight:700;padding:12px 0}
+.logo{text-decoration:none;display:inline-flex}.lg{height:50px;width:auto;display:block;filter:drop-shadow(0 5px 10px #0009)}
+.hero h1{font-size:clamp(40px,5.2vw,76px);font-weight:800;letter-spacing:-.035em;line-height:.98;max-width:18ch;margin-top:30vh}
+.hero .sub{font-size:clamp(18px,1.6vw,21px);max-width:46ch;margin:18px 0 24px;color:#e3e8f5}
+.act0 .btn{background:#ffc400;color:#0b1f5c;min-height:54px}
+.inst{margin-top:14px;max-width:44ch}.inst summary{font-weight:700;cursor:pointer;min-height:32px}.inst ol{margin:6px 0 0;padding-left:22px}
+</style>
+<header class="hero">
+  <picture><source media="(max-width:760px)" srcset="img/station-haut.webp"><img class="scene" src="img/station-large.webp" alt="Un métro entre dans une station carrelée de blanc"></picture>
+  <div class="in" style="position:relative">
+    <nav><a class="logo" href="#accueil"><svg class="lg" viewBox="0 0 212 84" role="img" aria-label="IATP"><rect width="212" height="84" rx="12" fill="#123a9c"/><rect x="5" y="5" width="202" height="74" rx="8" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M30 38v26M52 64l19-42 19 42M61 51h20M100 22h40M120 22v42M154 64V22h17a13 13 0 0 1 0 26h-17" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="22" r="7.5" fill="#ffc400"/></svg></a><a href="#edition">Lire l'édition du jour</a></nav><div>
+    <h1>L'IA pour ton business, le temps d'un trajet</h1>
+    <p class="sub">Chaque matin, pour les profils marketing et business : l'actu utile, une compétence à prendre et une idée à lancer et tester avec l'IA.</p>
+    <div class="act0"><a class="btn" href="#edition">Lire l'édition du jour</a></div>
+    <details class="inst" id="inst"><summary>Installer l'app sur iPhone</summary><ol><li>Ouvre cette page dans Safari.</li><li>Touche le bouton Partager (il peut être dans le menu « … »).</li><li>Choisis « Sur l'écran d'accueil », puis Ajouter.</li></ol></details>
+  </div></div>
+</header>
+
+<style>
+.plan{background:#07090f;color:#fff;--bg:#07090f;--ink:#fff;--soft:#b7c1d6;--rail:#ffc400;padding-block:clamp(52px,8vw,96px)}
+.plan ol{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.plan li{position:relative;padding:36px 22px 0 0}
+.plan li::before{content:"";position:absolute;top:8px;left:0;right:0;height:9px;background:var(--rail)}
+.plan li:last-child::before{right:auto;width:14px}
+.plan li::after{content:"";position:absolute;top:0;left:0;width:25px;height:25px;border-radius:50%;background:var(--bg);border:6px solid var(--ink)}
+.plan li p{color:var(--soft);margin-top:6px}
+@media(max-width:900px){.plan ol{grid-template-columns:1fr}.plan li{padding:0 0 30px 46px}.plan li::before{top:10px;bottom:-10px;left:8px;right:auto;width:9px;height:auto}.plan li:last-child::before{display:none}}
+.jour{background:var(--jaune);color:#0b1f5c;padding-block:clamp(48px,7vw,84px)}
+.jour .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px 64px;align-items:start}
+.jour ul{list-style:none;margin:0;padding:0}.jour li{padding:15px 0;border-bottom:2px solid #0b1f5c;font-weight:700;font-size:18px;line-height:1.35}.jour li:first-child{padding-top:0}
+.jour .btn{background:#0b1f5c;color:#fff;margin-top:24px}
+@media(max-width:760px){.jour .in{grid-template-columns:1fr}}
+.pied{background:#07090f;color:#f4f7ff;padding-block:44px}.pied .in{display:grid;gap:14px}
+</style>
+<section class="plan"><div class="in">
+  <h2>Une ligne, cinq arrêts</h2>
+  <ol>
+    <li><h3>Actus</h3><p>Marketing, business, outils : ce qui change et ce que tu peux en faire dès aujourd'hui.</p></li>
+    <li><h3>Apprendre</h3><p>Deux notions qui servent en réunion, avec un schéma à manipuler du pouce.</p></li>
+    <li><h3>Atelier</h3><p>Une idée de business par jour, les prompts pour la créer et un test pour savoir si elle tient.</p></li>
+    <li><h3>Code</h3><p>Sans prérequis : un quiz, un code traduit en français et un petit outil à écrire, seul ou avec une IA.</p></li>
+    <li><h3>Terminus</h3><p>Ton ticket avec ton score sur 10, prêt à envoyer à un collègue.</p></li>
+  </ol>
+</div></section>
+<section class="jour"><div class="in">
+  <div><h2>À bord ce matin</h2><p style="margin-top:14px" id="jchapo"></p><a class="btn" href="#edition">Monter à bord</a></div>
+  <ul id="jtitres"></ul>
+</div></section>
+<footer class="pied"><div class="in">
+  <p class="logo"><svg class="lg" viewBox="0 0 212 84" role="img" aria-label="IATP"><rect width="212" height="84" rx="12" fill="#123a9c"/><rect x="5" y="5" width="202" height="74" rx="8" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M30 38v26M52 64l19-42 19 42M61 51h20M100 22h40M120 22v42M154 64V22h17a13 13 0 0 1 0 26h-17" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="22" r="7.5" fill="#ffc400"/></svg></p>
+  <p>Tes scores et ton carnet restent sur ton téléphone. Les textes sont rédigés avec une IA à partir des sources citées : en cas de doute, ouvre la source.</p>
+  <p>IATP : IA, Trajets &amp; Prompts. Projet personnel, sans aucun lien avec la RATP.</p>
+</div></footer>
+</div>
+
+<div id="edition" hidden>
+<style>
+.barre{position:sticky;top:0;padding-top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.barre .in{display:flex;align-items:center;gap:22px;padding-block:8px}
+.barre .lg{height:34px}
+.ligne{position:relative;flex:1;display:flex;justify-content:space-between}
+.ligne::before{content:"";position:absolute;left:22px;right:22px;top:12px;height:6px;border-radius:3px;background:var(--rail)}
+.ligne button{position:relative;background:none;color:inherit;padding:28px 0 0;min-width:52px;min-height:48px;font-size:13px;font-weight:500}
+.ligne button::before{content:"";position:absolute;top:7px;left:calc(50% - 8px);width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--ink)}
+.ligne button[aria-current]{font-weight:700}
+#train{position:absolute;top:4px;left:0;width:36px;height:22px;pointer-events:none}
+@media(max-width:560px){.barre .logo{display:none}}
+.tete{background:#07090f url(img/station-large.webp) 40% 30%/cover;color:#fff;position:relative;padding-block:clamp(150px,24vw,300px) clamp(28px,4vw,48px)}.tete::before{content:"";position:absolute;inset:0;background:linear-gradient(#05070d00 6%,#05070da6 34%,#05070de6 62%,#05070d)}.tete .in{position:relative}
+.tete h1{font-size:clamp(36px,6vw,68px);letter-spacing:-.03em;line-height:1;font-weight:800;max-width:19ch;margin:10px 0 16px}
+.tete p{max-width:62ch}
+.duree{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:24px}
+.duree button{background:#ffffff24;color:#fff}.duree button[aria-pressed=true]{background:#ffc400;color:#07090f}
+.duree select{min-height:46px;border-radius:10px;border:0;background:#fff;color:#07090f;padding:0 12px;font-size:16px}
+.sec{padding-block:0 clamp(48px,7vw,84px);scroll-margin-top:64px}
+.chif{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px 56px;align-items:center;padding-bottom:clamp(36px,5vw,56px)}
+.chif .n{font:800 clamp(38px,6vw,60px)/1 Figtree,sans-serif;margin-bottom:12px;text-wrap:balance}
+.bar{margin:10px 0;font-size:15px}.bar i{display:block;height:26px;background:var(--rail);border-radius:3px;margin-top:3px}
+.bar span{float:right;font-weight:700}
+.actus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.actus article{border-top:3px solid var(--ink);padding:18px 0 38px}
+.actus small{font-size:15px;color:var(--rail);font-weight:700}
+.actus h3{margin:4px 0 10px;font-size:25px}.actus p+p{margin-top:10px}
+.actus .pq{font-weight:700}.src{font-size:15px;color:var(--soft)}
+#bref ul{margin:14px 0 0;padding-left:20px;max-width:75ch}#bref li{margin-bottom:8px}
+@media(max-width:760px){.chif,.actus{grid-template-columns:1fr}}
+</style>
+<div class="barre"><div class="in"><a class="logo" href="#accueil"><svg class="lg" viewBox="0 0 212 84" role="img" aria-label="IATP"><rect width="212" height="84" rx="12" fill="#123a9c"/><rect x="5" y="5" width="202" height="74" rx="8" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M30 38v26M52 64l19-42 19 42M61 51h20M100 22h40M120 22v42M154 64V22h17a13 13 0 0 1 0 26h-17" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="22" r="7.5" fill="#ffc400"/></svg></a>
+  <div class="ligne" id="ligne">
+    <button data-s="s-actus">Actus</button><button data-s="s-app">Apprendre</button><button data-s="s-lab">Atelier</button><button data-s="s-code">Code</button><button data-s="s-fin">Terminus</button>
+    <svg id="train" viewBox="0 0 36 22" aria-hidden="true"><rect width="36" height="17" rx="5" fill="#ffc400" stroke="#0b1f5c" stroke-width="2"/><path d="M6 5h7v6H6zM16 5h7v6h-7zM26 5h5v6h-5z" fill="#0b1f5c"/><circle cx="9" cy="18" r="3" fill="#0b1f5c"/><circle cx="27" cy="18" r="3" fill="#0b1f5c"/></svg>
+  </div></div></div>
+<header class="tete"><div class="in">
+  <p id="edate"></p><h1 id="etitre">Chargement de l'édition…</h1><p id="echapo"></p>
+  <div class="duree"><span>Ton trajet :</span><span id="durees" style="display:flex;gap:6px;flex-wrap:wrap"></span><select id="choix" aria-label="Choisir une édition" hidden></select></div>
+</div></header>
+<main>
+<section class="sec" id="s-actus"><div class="mur"><div class="mi"><div class="plq" role="heading" aria-level="2">Actus</div></div></div><div class="in"><div class="chif" id="chif"></div><div class="actus" id="actus"></div><div id="bref"></div></div></section>
+
+<style>
+.app{background:var(--rose)}
+.app .in>h2,.code .in>h2{margin-bottom:28px}
+.lecon{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:center;padding-block:28px;border-top:3px solid var(--ink)}
+.lecon p{margin-top:12px}.lab{background:var(--bg);border-radius:14px;padding:22px}
+.lab label{display:block;font-weight:700;margin-bottom:12px}.lab input{width:100%;accent-color:var(--rail);height:32px;display:block}
+.lab .gros{font:800 44px/1 Figtree,sans-serif;margin:8px 0}
+.jauge{height:26px;background:var(--line);border-radius:3px;position:relative;margin:10px 0 6px}.jauge i{position:absolute;inset:0 auto 0 0;background:var(--rail);border-radius:3px}.jauge b{position:absolute;top:-5px;bottom:-5px;width:4px;background:var(--ink)}
+.mot{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;margin-top:7px}.mot span{height:24px;border-radius:3px;background:var(--line)}.mot .a{background:var(--rail)}.mot .b{background:var(--jaune)}
+@media(max-width:760px){.lecon{grid-template-columns:1fr}}
+</style>
+<section class="sec app" id="s-app"><div class="mur"><div class="mi"><div class="plq" role="heading" aria-level="2">Apprendre</div></div></div><div class="in"><h2>Deux choses à retenir</h2><div id="lecons"></div></div></section>
+
+<style>
+.lab2{background:#07090f;color:#f4f7ff}
+.lab2 .in>p{max-width:66ch;margin-top:10px}
+.lab2 h3.id{font-size:clamp(28px,4.4vw,42px);font-weight:800;color:#ffc400;margin-top:10px;max-width:22ch}
+.qui{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 56px;margin:28px 0 40px}
+.qui b,.et b{display:block;color:#ffc400;margin-bottom:4px}
+.et{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:20px 0}
+.et div{border-top:6px solid #7fa4ff;padding-top:14px}
+.seuil{background:#ffc400;color:#0b1f5c;border-radius:12px;padding:20px 24px;font-weight:700;font-size:19px;margin-top:28px!important;max-width:none!important}
+.lab2 h3{margin-top:44px}
+.lab2 details{border-bottom:1px solid #3b4763;padding:14px 0}.lab2 summary{font-weight:700;font-size:18px;cursor:pointer;min-height:32px}
+.lab2 pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1b2438;border-radius:10px;padding:16px;margin:12px 0;line-height:1.55}
+.lab2 button{background:#f4f7ff;color:#0b1f5c}.lab2 button.plain{background:none;color:inherit;border-color:#3b4763}.lab2 button[aria-pressed=true]{background:#ffc400;color:#0b1f5c;border-color:#ffc400}
+#note{display:block;width:100%;min-height:96px;margin-top:14px;background:#1b2438;color:#f4f7ff;border:0;border-radius:10px;padding:14px;font:16px/1.5 Figtree,sans-serif;resize:vertical}
+#note::placeholder{color:#b7c1d6}#carnet{list-style:none;padding:0;margin:18px 0 0}#carnet li{border-top:1px solid #3b4763;padding:12px 0;overflow-wrap:anywhere}
+@media(max-width:760px){.qui,.et{grid-template-columns:1fr}}
+</style>
+<section class="sec lab2" id="s-lab"><div class="mur"><div class="mi"><div class="plq" role="heading" aria-level="2">Atelier</div></div></div><div class="in"><div id="atelier"></div>
+  <h3>Ton carnet d'idées</h3><p>Où en es-tu avec celle-ci ?</p><div class="act" id="etats"></div>
+  <textarea id="note" aria-label="Ta note sur cette idée" placeholder="Ta version de l'idée, qui appeler, ce que le test a donné…"></textarea>
+  <div class="act"><button id="notok">Enregistrer</button><span id="notmsg" role="status"></span></div><ul id="carnet"></ul>
+</div></section>
+
+<style>
+.wag em{display:block;font:400 14px/1.4 Figtree,sans-serif;color:#eceae4;margin-top:3px}
+.jeu{border-top:3px solid var(--ink);padding-block:26px 44px}.jeu>h3{font-size:27px;margin-bottom:12px}.jeu>p{max-width:66ch}
+.quiz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:20px}
+.quiz pre,.wag,textarea.ed,.sol{background:#0b1f5c;color:#f4f7ff;border-radius:10px;padding:14px}
+.quiz pre{margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.quiz .ch{display:grid;gap:8px;margin-top:12px}
+.ch button{justify-content:flex-start;text-align:left;background:none;color:inherit;border:2px solid var(--line);font-weight:500}
+.ch button:disabled{opacity:1}.ch .juste{border-color:var(--ok);background:var(--ok);color:var(--bg);font-weight:700}.ch .faux{border-color:var(--rail);text-decoration:line-through}
+.exp{margin-top:12px!important;font-size:16px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;margin-top:20px}
+.duo b{display:block;margin-bottom:8px}
+.pile{display:grid;gap:6px;align-content:start}
+.wag{display:block;width:100%;text-align:left;white-space:pre-wrap;font:500 14px/1.5 "JetBrains Mono",monospace;padding:12px;border-left:10px solid var(--rail)}
+.vide{border:2px dashed var(--line);border-radius:10px;padding:14px;color:var(--soft)}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+textarea.ed{display:block;width:100%;min-height:190px;border:0;font-size:16px;line-height:1.55;resize:vertical;margin-top:18px;tab-size:2}
+.tests{margin-top:16px;display:grid;gap:6px;overflow-wrap:anywhere;font-size:15px}.tests .ok{color:var(--ok);font-weight:700}.tests .ko{color:var(--rail);font-weight:700}
+.sol{margin-top:14px}
+@media(max-width:760px){.quiz,.duo{grid-template-columns:1fr}}
+.fin{padding-bottom:calc(clamp(44px,7vw,80px) + env(safe-area-inset-bottom,0px));background:var(--jaune);color:#0b1f5c}
+.fin .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:center}
+.ticket{background:#fff;color:#0b1f5c;border-radius:12px;padding:26px;display:grid;grid-template-columns:1fr auto;gap:6px 20px;transform:rotate(-2deg);border-left:16px solid #0f3aa6;box-shadow:0 14px 26px #0004}
+.ticket .s{font:800 72px/1 Figtree,sans-serif;grid-row:span 3}
+.fin button{background:#0b1f5c;color:#fff}
+@media(max-width:760px){.fin .in,.ticket{grid-template-columns:1fr}.ticket .s{grid-row:auto}}
+</style>
+<section class="sec code" id="s-code"><div class="mur"><div class="mi"><div class="plq" role="heading" aria-level="2">Code</div></div></div><div class="in"><p style="margin:0 0 28px;font-size:19px;max-width:62ch">L'objectif n'est pas de devenir développeur, mais de comprendre et de corriger ce que l'IA te fabrique.</p>
+  <div class="jeu"><h3>Quatre questions, un pouce</h3><div class="quiz" id="quiz"></div></div>
+  <div class="jeu" id="jwag"><h3>Accroche les wagons</h3><p id="wcons"></p>
+    <div class="duo"><div><b>Sur le quai</b><div class="pile" id="quai"></div></div><div><b>Ta rame</b><div class="pile" id="rameJ"></div></div></div>
+    <div class="act"><button id="wok">Faire partir</button><button class="plain" id="wre">Tout décrocher</button><span id="wmsg" role="status"></span></div></div>
+  <div class="jeu" id="jdef"><h3 id="dtit"></h3><p id="dcons"></p>
+    <textarea class="ed" id="ed" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Ton code JavaScript"></textarea>
+    <div class="act"><button id="run">Lancer les tests</button><button class="plain" id="ind">Indice</button><button class="plain" id="dprompt">Copier un prompt d'aide</button><button class="plain" id="voir">Voir une solution</button></div>
+    <p class="exp" id="indt" hidden></p><pre class="sol" id="sol" hidden></pre><div class="tests" id="tests" role="status"></div></div>
+</div></section>
+<section class="sec fin" id="s-fin"><div class="mur"><div class="mi"><div class="plq" role="heading" aria-level="2">Terminus</div></div></div><div class="in">
+  <div><h2>Terminus, tout le monde descend</h2><p style="margin:14px 0 20px">Quiz : 1 point par bonne réponse. Wagons et défi : 3 points chacun. Envoie ton ticket à quelqu'un qui code mieux que toi.</p><button id="copie">Copier mon résultat</button></div>
+  <div class="ticket"><strong>IATP</strong><div class="s" id="score">0</div><span id="tdate"></span><span id="tcum"></span></div>
+</div></section>
+</main>
+</div>
+
+<script>
+{
+const $=i=>document.getElementById(i),nb=s=>String(s).replace(/ (?=[:?!;»%€])|(?<=«) |(?<=\d) (?=\d{3})/g,'\u00a0'),esc=s=>nb(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const lire=(k,d)=>{try{return JSON.parse(localStorage.getItem('strapontin:'+k))??d}catch{return d}};
+const garder=(k,v)=>{try{localStorage.setItem('strapontin:'+k,JSON.stringify(v))}catch{}};
+const lien=s=>/^https:\/\//.test(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nom)}</a>`:esc(s.nom);
+const jour=d=>{const [y,m,j]=d.split('-').map(Number);const t=new Date(y,m-1,j).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});return t[0].toUpperCase()+t.slice(1)};
+
+/* navigation */
+const DUR=[['5 min',3,1],['10 min',4,1],['Tout lire',99,99]];
+let E,S,T={},dates=[],dur=lire('duree',2);
+const route=()=>{const h=location.hash.slice(1),ed=/^e(dition$|-\d)/.test(h);$('accueil').hidden=ed;$('edition').hidden=!ed;scrollTo(0,0);if(ed){const d=h.startsWith('e-')?h.slice(2):dates[0];if(d&&dates.includes(d))ouvrir(d);else if(dates[0])ouvrir(dates[0])}avance()};
+const secs=[...document.querySelectorAll('#ligne button')];
+secs.forEach(b=>b.onclick=()=>$(b.dataset.s).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
+const avance=()=>{if($('edition').hidden)return;const y=scrollY+90,tops=secs.map(b=>$(b.dataset.s).getBoundingClientRect().top+scrollY);
+ const bas=scrollY+innerHeight>=document.documentElement.scrollHeight-4;let i=tops.findLastIndex(t=>t<=y);const L=secs.length-1;if(bas)i=L;
+ const c=secs.map(b=>b.offsetLeft+b.offsetWidth/2),a=Math.max(i,0),f=i<0||a==L?0:Math.min(1,(y-tops[a])/(tops[a+1]-tops[a]));
+ $('train').style.transform=`translateX(${(a==L?c[L]:c[a]+(c[a+1]-c[a])*f)-18}px)`;
+ secs.forEach((b,n)=>n==a?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))};
+addEventListener('scroll',avance,{passive:true});addEventListener('resize',avance);addEventListener('hashchange',route);
+
+/* édition */
+const charge=async d=>T[d]??=await fetch('editions/'+d+'.json').then(r=>{if(!r.ok)throw 0;return r.json()});
+const sauve=()=>{garder(E.date,S);score()};
+const score=()=>{const q=E.quiz.filter((x,i)=>S.quiz[i]===x.bonne).length,n=q+(S.wag?3:0)+(S.def?3:0);$('score').textContent=n+'/10';
+ const c=lire('trajets',[]);if(n&&!c.includes(E.date)){c.push(E.date);garder('trajets',c)}$('tcum').textContent=c.length>1?c.length+' trajets validés':c.length?'Premier trajet validé':'Pas encore composté';return n};
+async function ouvrir(d){
+ try{E=await charge(d)}catch{$('etitre').textContent="Cette édition n'a pas pu être chargée";$('echapo').textContent='Vérifie ta connexion, puis recharge la page.';return}
+ S={quiz:[],rame:[],...lire(d,{})};
+ $('edate').textContent=$('tdate').textContent=jour(d);$('etitre').textContent=nb(E.titre);$('echapo').textContent=nb(E.chapo);
+ $('choix').hidden=dates.length<2;$('choix').innerHTML=dates.map(x=>`<option value="${esc(x)}"${x==d?' selected':''}>${esc(jour(x))}</option>`).join('');
+ const c=E.chiffre,mx=Math.max(...c.barres.map(b=>b.valeur));
+ $('chif').innerHTML=`<div><p class="n">${esc(c.titre)}</p><p>${esc(c.texte)}</p><p class="src">Source : ${lien(c.source)}</p></div><div>${c.barres.map(b=>`<div class="bar">${esc(b.nom)}<span>${esc(b.label)}</span><i style="width:${b.valeur/mx*100}%"></i></div>`).join('')}</div>`;
+ trajet();quiz();wagons();atelier();
+ $('wcons').textContent=E.wagons.consigne+' Touche une ligne pour l’accrocher, touche-la encore pour la décrocher.';
+ $('dtit').textContent=E.defi.titre;$('dcons').textContent=E.defi.consigne;$('ed').value=S.code??E.defi.depart;$('sol').textContent=E.defi.solution;$('indt').textContent=E.defi.indice;$('dprompt').hidden=!E.defi.prompt;
+ $('sol').hidden=$('indt').hidden=true;$('tests').innerHTML=S.def?'<p class="ok">Défi déjà réussi.</p>':'';score();avance()}
+const trajet=()=>{const [,na,nl]=DUR[dur];
+ $('durees').innerHTML=DUR.map((x,i)=>`<button data-i="${i}" aria-pressed="${i==dur}">${x[0]}</button>`).join('');
+ $('actus').innerHTML=E.actus.slice(0,na).map(a=>`<article><small>${esc(a.sujet)}</small><h3>${esc(a.titre)}</h3><p>${esc(a.texte)}</p><p class="pq">Pour toi : ${esc(a.pourquoi)}</p><p class="src">Source : ${lien(a.source)}</p></article>`).join('');
+ $('bref').innerHTML=dur&&E.bref?.length?`<h3>Aussi dans l'actu IA</h3><ul>${E.bref.map(b=>`<li>${esc(b.texte)} <span class="src">${lien(b.source)}</span></li>`).join('')}</ul>`:'';
+ $('lecons').innerHTML=E.apprendre.slice(0,nl).map(l=>`<div class="lecon"><div><h3>${esc(l.titre)}</h3>${l.texte.map(t=>`<p>${esc(t)}</p>`).join('')}</div>${l.outil?`<div class="lab" data-o="${esc(l.outil)}"></div>`:l.code?`<pre class="sol">${esc(l.code)}</pre>`:''}</div>`).join('');
+ document.querySelector('.app h2').textContent=Math.min(nl,E.apprendre.length)>1?'Deux choses à retenir':'Une chose à retenir';
+ document.querySelectorAll('.lab').forEach(b=>LAB[b.dataset.o]?LAB[b.dataset.o](b):b.remove());$('jdef').hidden=dur==0;$('jwag').hidden=dur==0;avance()};
+$('durees').onclick=e=>{const b=e.target.closest('button');if(b){dur=+b.dataset.i;garder('duree',dur);trajet()}};
+$('choix').onchange=e=>location.hash='e-'+e.target.value;
+
+/* atelier et carnet privé */
+const ETATS=['À tester','En test','Je la garde','J\u2019abandonne'];let notes=lire('carnet',{}),brouillon={};
+const copier=async(b,t)=>{const n=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copié'}catch{b.textContent='Copie refusée : sélectionne le texte'}setTimeout(()=>b.textContent=n,2500)};
+const atelier=()=>{const a=E.atelier;$('s-lab').hidden=!a;secs.find(b=>b.dataset.s=='s-lab').hidden=!a;if(!a)return;
+ $('atelier').innerHTML=`<h3 class="id">${esc(a.titre)}</h3><div class="qui"><div><b>Le problème</b>${esc(a.probleme)}</div><div><b>Qui paierait</b>${esc(a.client)}</div></div><h3>Le test en 48 heures</h3><div class="et">${a.etapes.map(x=>`<div><b>${esc(x.quand)}</b>${esc(x.quoi)}</div>`).join('')}</div><p class="seuil">${esc(a.seuil)}</p><p style="font-size:15px;margin-top:12px">C'est une piste à vérifier, pas une étude de marché.</p><h3>Les prompts à copier</h3>${a.prompts.map((p,i)=>`<details ${i?'':'open'}><summary>${esc(p.nom)}</summary><pre></pre><button data-p="${i}">Copier le prompt</button></details>`).join('')}`;
+ $('atelier').querySelectorAll('pre').forEach((x,i)=>x.textContent=a.prompts[i].texte);
+ brouillon=lire('note:'+E.date,null)||{};carnet(true)};
+$('atelier').onclick=e=>{const b=e.target.closest('[data-p]');if(b)copier(b,E.atelier.prompts[b.dataset.p].texte)};
+const carnet=plein=>{const n={...notes[E.date],...brouillon};$('etats').innerHTML=ETATS.map((x,i)=>`<button class="plain" data-e="${i}" aria-pressed="${n.etat===i}">${x}</button>`).join('');if(plein&&document.activeElement!==$('note'))$('note').value=n.note||'';
+ $('carnet').innerHTML=Object.entries(notes).sort().reverse().map(([d,x])=>`<li><b>${esc(x.titre)}</b><br>${esc(ETATS[x.etat]||'Sans statut')}${x.note?' : '+esc(x.note):''}</li>`).join('')};
+const brouille=o=>{brouillon={...brouillon,...o};garder('note:'+E.date,brouillon);$('notmsg').textContent='Pas encore enregistré'};
+$('etats').onclick=e=>{const b=e.target.closest('button');if(b){brouille({etat:+b.dataset.e});carnet()}};
+$('note').oninput=()=>brouille({note:$('note').value});
+$('notok').onclick=()=>{const d=E.date;notes[d]={titre:E.atelier.titre,etat:null,note:'',...notes[d],...brouillon};brouillon={};garder('note:'+d,null);garder('carnet',notes);carnet();const ok=lire('carnet',{})[d];$('notmsg').textContent=ok?'Enregistré sur ce téléphone':"L'enregistrement a échoué : le stockage du navigateur est bloqué"};
+
+/* schémas à manipuler */
+const LAB={
+ ab(b){b.innerHTML='<label for="vis">Visiteurs par page : <span></span></label><input id="vis" type="range" min="0" max="5" value="1"><div class="bar">Ancienne page<span class="v1"></span><i style="width:80%;background:var(--soft)"></i></div><div class="bar">Nouvelle page<span class="v2"></span><i></i></div><p class="gros" style="font-size:30px"></p><p class="src"></p>';
+  const r=b.querySelector('input'),q=x=>b.querySelector(x),f=()=>{const n=[200,1000,2000,3500,5000,10000][r.value],z=.01/Math.sqrt(2*.045*.955/n);q('label span').textContent=n.toLocaleString('fr-FR');q('.v1').textContent=n*.04+' ventes';q('.v2').textContent=n*.05+' ventes';q('.gros').textContent=z>1.96?'Signal crédible':z>1.28?'Encourageant, continue':'Peut-être du hasard';q('.src').textContent='Toujours 4 % contre 5 %. Seuil usuel de 95 % de confiance.'};r.oninput=f;f()},
+ relecture(b){b.innerHTML='<label for="rel">Part des tâches relues : <span></span></label><input id="rel" type="range" min="0" max="100" step="10" value="100"><div class="bar">À la main<span>1 000 min</span><i style="background:var(--soft)"></i></div><div class="bar">Avec l\u2019agent<span class="v"></span><i class="w"></i></div><p class="gros"></p><p class="src">Exemple : 100 tâches, 10 min à la main, 1 min pour lancer l\u2019agent, 8 min pour relire.</p>';
+  const r=b.querySelector('input'),f=()=>{const m=100+8*r.value;b.querySelector('label span').textContent=r.value+' %';b.querySelector('.v').textContent=m+' min';b.querySelector('.w').style.width=m/10+'%';b.querySelector('.gros').textContent=100-m/10+' % gagné'};r.oninput=f;f()},
+ quantification(b){b.innerHTML='<label for="bits">Bits par paramètre : <span></span></label><input id="bits" type="range" min="0" max="3" value="1"><p class="gros"></p><div class="jauge"><i></i><b style="left:50%"></b></div><p class="src">Pour 30 milliards de paramètres. Le trait marque 32 Go de mémoire.</p>';
+  const r=b.querySelector('input'),f=()=>{const n=[2,4,8,16][r.value],g=30*n/8;b.querySelector('label span').textContent=n;b.querySelector('.gros').textContent=String(g).replace('.',',')+' Go';b.querySelector('i').style.width=Math.min(100,g/64*100)+'%'};r.oninput=f;f()},
+ decoupe(b){b.innerHTML='<label for="rec">Mots en commun : <span></span></label><input id="rec" type="range" min="0" max="3" value="1"><div class="m"></div><p class="src" style="margin-top:14px"></p>';
+  const r=b.querySelector('input'),f=()=>{const c=+r.value,l=[];for(let i=0;i<12;i+=5-c){l.push(i);if(i+5>=12)break}b.querySelector('label span').textContent=c;
+  b.querySelector('.m').innerHTML=l.map((s,k)=>`<div class="mot">${Array.from({length:12},(_,i)=>`<span class="${i>=s&&i<s+5?(k&&i<l[k-1]+5?'b':'a'):''}"></span>`).join('')}</div>`).join('');
+  b.querySelector('.src').textContent=`12 mots, morceaux de 5 : ${l.length} morceaux à analyser. En jaune, les mots lus deux fois.`};r.oninput=f;f()}};
+
+/* quiz */
+const quiz=()=>{$('quiz').innerHTML=E.quiz.map((q,i)=>{const r=S.quiz[i],f=r!=null;return `<div><strong>${esc(q.question)}</strong>${q.code?`<pre>${esc(q.code)}</pre>`:''}<div class="ch">${q.choix.map((c,j)=>`<button data-q="${i}" data-c="${j}" ${f?'disabled':''} class="${f&&j==q.bonne?'juste':f&&j==r?'faux':''}">${esc(c)}</button>`).join('')}</div>${f?`<p class="exp">${r==q.bonne?'Bien vu. ':'Raté. '}${esc(q.explication)}</p>`:''}</div>`}).join('')};
+$('quiz').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;S.quiz[+b.dataset.q]=+b.dataset.c;sauve();quiz()};
+
+/* wagons */
+const wagons=()=>{const w=E.wagons,h=i=>`<button class="wag" data-l="${i}">${esc(w.lignes[i])}${w.sens?`<em>${esc(w.sens[i])}</em>`:''}</button>`,q=w.melange.filter(i=>!S.rame.includes(i));
+ $('quai').innerHTML=q.map(h).join('')||'<p class="vide">Quai vide. Fais partir la rame.</p>';$('rameJ').innerHTML=S.rame.map(h).join('')||'<p class="vide">Touche la première ligne de la fonction.</p>';
+ $('wok').disabled=q.length>0;$('wmsg').textContent=S.wag?'En route ! '+w.explication:''};
+$('jwag').onclick=e=>{const b=e.target.closest('.wag');if(!b)return;const i=+b.dataset.l;S.rame=S.rame.includes(i)?S.rame.filter(x=>x!=i):[...S.rame,i];sauve();wagons()};
+$('wre').onclick=()=>{S.rame=[];sauve();wagons()};
+$('wok').onclick=()=>{const bon=E.wagons.ordres.some(o=>o.every((x,i)=>x==S.rame[i]));if(bon){S.wag=true;sauve();wagons()}else{const n=Math.max(...E.wagons.ordres.map(o=>{let k=0;while(o[k]==S.rame[k])k++;return k}));$('wmsg').textContent=n?`Ça déraille après la ligne ${n}.`:'La première ligne n’est pas la bonne.'}};
+
+/* défi : le code tourne dans un worker isolé, arrêté au bout de 2 s */
+$('ed').oninput=()=>{S.code=$('ed').value;garder(E.date,S)};
+$('ind').onclick=()=>$('indt').hidden=!$('indt').hidden;$('dprompt').onclick=()=>copier($('dprompt'),E.defi.prompt);$('voir').onclick=()=>$('sol').hidden=!$('sol').hidden;
+$('run').onclick=()=>{const D=E.defi,out=$('tests'),rate=m=>{out.innerHTML=`<p class="ko">${esc(m)}</p>`;$('run').disabled=false};$('run').disabled=true;out.textContent='Tests en cours…';
+ let w,u;try{u=URL.createObjectURL(new Blob([$('ed').value,`\n;postMessage(${JSON.stringify(D.tests.map(t=>t.entree))}.map(x=>{try{return{v:JSON.stringify(${D.fonction}(...[].concat(x)))}}catch(e){return{e:String(e)}}}))`],{type:'text/javascript'}));w=new Worker(u)}catch{return rate('Ce navigateur ne permet pas de lancer le code ici.')}
+ const fini=()=>{clearTimeout(t);w.terminate();URL.revokeObjectURL(u);$('run').disabled=false},t=setTimeout(()=>{fini();rate('Trop long : une boucle infinie, peut-être ?')},2000);
+ w.onerror=e=>{e.preventDefault();fini();rate(e.message||'Erreur de syntaxe.')};
+ w.onmessage=e=>{fini();if(!Array.isArray(e.data)||e.data.length!=D.tests.length)return rate('Résultat inattendu : retire les postMessage de ton code.');let ok=0;
+  out.innerHTML=D.tests.map((x,i)=>{const r=e.data[i],b=r.v===JSON.stringify(x.attendu);ok+=b;return `<div><span class="${b?'ok':'ko'}">${b?'Réussi':'Raté'}</span> : ${esc([].concat(x.entree).join(', '))}${b?'':`<br>Attendu : ${esc(x.attendu)}<br>Obtenu : ${esc(r.e||r.v||'undefined')}`}</div>`}).join('');
+  if(ok==D.tests.length){S.def=true;sauve();out.innerHTML+='<p class="ok">Tous les tests passent. Bien joué.</p>'}}};
+$('copie').onclick=async()=>{const t=`IATP, ${jour(E.date).toLowerCase()} : ${score()}/10. Tu fais mieux ?`;try{await navigator.clipboard.writeText(t);$('copie').textContent='Copié'}catch{$('copie').textContent=t}setTimeout(()=>$('copie').textContent='Copier mon résultat',4000)};
+
+/* départ */
+const demarre=async()=>{try{dates=(await fetch('editions/index.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()})).filter(d=>/^\d{4}-\d\d-\d\d$/.test(d)).sort().reverse();const j=await charge(dates[0]);$('jchapo').textContent=nb(j.chapo);$('jtitres').innerHTML=j.actus.map(a=>`<li>${esc(a.titre)}</li>`).join('')}catch{$('etitre').textContent="L'édition n'a pas pu être chargée";$('echapo').textContent='Vérifie ta connexion, puis rouvre l’app.'}route()};
+demarre();
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)$('inst').hidden=true;
+/* iOS garde l'app en mémoire : au retour, on cherche une nouvelle édition */
+document.addEventListener('visibilitychange',async()=>{if(document.hidden)return;try{const l=(await fetch('editions/index.json',{cache:'no-cache'}).then(r=>r.json())).sort().reverse();if(l[0]&&l[0]!==dates[0]){dates=l;location.hash='edition';demarre()}}catch{}});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>

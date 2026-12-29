@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-29",
+ "titre": "ChatGPT veut écrire ta campagne et te vendre l'emplacement",
+ "chapo": "OpenAI avance sur le terrain des équipes marketing, Google retire un billet gênant sur les clics, et des fondateurs racontent comment exister face aux géants. À l'atelier : une offre à tester en 48 heures avec l'IA.",
+ "chiffre": {
+  "titre": "De 602 à 186 987 annonceurs",
+  "texte": "C'est la croissance des pubs dans ChatGPT entre mars et début décembre, estimée par Similarweb. Le revers : près d'un annonceur actif sur deux ne revient pas le mois suivant, et le taux de clic baisse. À tester avec un petit budget et une mesure solide.",
+  "barres": [
+   {
+    "nom": "Au lancement, 30 mars",
+    "valeur": 602,
+    "label": "602"
+   },
+   {
+    "nom": "30 novembre",
+    "valeur": 181040,
+    "label": "181 040"
+   },
+   {
+    "nom": "5 décembre",
+    "valeur": 186987,
+    "label": "186 987"
+   }
+  ],
+  "source": {
+   "nom": "Search Engine Land",
+   "url": "https://searchengineland.com/chatgpt-ads-advertiser-growth-surges-300x-but-u-s-adoption-stalls-504849"
+  }
+ },
+ "actus": [
+  {
+   "sujet": "Marketing",
+   "titre": "OpenAI lance ChatGPT for Marketing",
+   "texte": "Annoncé le 18 décembre, le produit relie ChatGPT à HubSpot, Figma, Adobe ou Canva. Étude, plan de campagne et visuels se préparent au même endroit, à côté de l'offre publicitaire maison.",
+   "pourquoi": "Prends une vraie campagne passée, refais le brief avec l'outil et compare. Tu sauras en une heure ce qu'il t'apporte.",
+   "source": {
+    "nom": "PPC Land",
+    "url": "https://ppc.land/openai-wants-to-write-the-campaign-and-sell-the-ad-slot-too/"
+   }
+  },
+  {
+   "sujet": "Trafic",
+   "titre": "Google retire un billet qui admettait peu de clics depuis sa recherche IA",
+   "texte": "Une équipe cloud de Google y écrivait que très peu d'internautes visitent les sites cités. L'entreprise juge le texte trop large, l'a supprimé, et maintient que ses résumés IA n'ont presque pas d'effet sur le trafic.",
+   "pourquoi": "N'attends pas l'arbitrage : suis à part les visites venues des moteurs et des assistants, et renforce un canal à toi, comme l'e-mail.",
+   "source": {
+    "nom": "Geekit",
+    "url": "https://www.geekit.fr/actualites/intelligence-artificielle/6946/recherche-ia-de-google-un-billet-supprime-admet-la-chute-des-clics"
+   }
+  },
+  {
+   "sujet": "Entreprendre",
+   "titre": "Survivre quand OpenAI sort ton idée : la question à se poser",
+   "texte": "Un investisseur et deux patrons de la tech ont partagé leurs leçons à TechCrunch Disrupt. Leur test : ton activité prend-elle de la valeur quand les modèles progressent, ou est-elle effacée ? Connaissance du métier et intégration au quotidien du client aident, sans protéger pour toujours.",
+   "pourquoi": "Ton expérience du marketing est un avantage. Pars d'un problème que tu connais mieux qu'un labo.",
+   "source": {
+    "nom": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+   }
+  },
+  {
+   "sujet": "Management",
+   "titre": "Le coût caché des agents : les relire",
+   "texte": "Selon EY, 58 % des salariés interrogés pensent que vérifier le travail d'un agent demandera plus d'effort que le faire eux-mêmes. Un institut américain estime ce contrôle à environ 13 650 dollars par an et par personne, à raison de six heures par semaine.",
+   "pourquoi": "Dans ton prochain calcul de rentabilité, ajoute une ligne « relecture ». C'est souvent elle qui décide.",
+   "source": {
+    "nom": "Leadership Execution Institute (communiqué)",
+    "url": "https://www.einpresswire.com/article/964151236/institute-analysis-finds-checking-ai-agents-work-can-cost-1-4-million-a-year-for-every-100-employees"
+   }
+  },
+  {
+   "sujet": "Publicité",
+   "titre": "Meta ciblera ses pubs avec un résumé de tes échanges avec son IA",
+   "texte": "À partir du 31 mars 2027 au plus tôt, un résumé des centres d'intérêt tirés des conversations avec Muse pourra servir sur Facebook et Instagram, si les comptes sont liés. Rien ne dit encore si l'Europe est concernée.",
+   "pourquoi": "Un signal d'intention nouveau pour tes campagnes, et une question de confiance à préparer avec ton juridique.",
+   "source": {
+    "nom": "Geekit",
+    "url": "https://www.geekit.fr/actualites/intelligence-artificielle/6924/meta-muse-vos-conversations-avec-l-ia-serviront-a-cibler-les-pubs"
+   }
+  },
+  {
+   "sujet": "Service client",
+   "titre": "Un e-mail poli suffit à faire parler une IA de support",
+   "texte": "Trois filtres de sécurité ont été testés sur 79 faux e-mails clients. Ils arrêtent presque toutes les attaques brutales, mais le meilleur ne bloque que 60 % des demandes courtoises.",
+   "pourquoi": "Avant de brancher un assistant sur ta boîte de contact, retire de sa vue les codes promo internes et fais valider les réponses.",
+   "source": {
+    "nom": "Towards Data Science",
+    "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox"
+   }
+  }
+ ],
+ "bref": [
+  {
+   "texte": "La loi américaine durcissant l'export de puces IA passera sans la signature de Trump.",
+   "source": {
+    "nom": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+   }
+  },
+  {
+   "texte": "La Chine examine sa première loi générale sur l'IA, en 81 articles.",
+   "source": {
+    "nom": "Pasquale Pillitteri",
+    "url": "https://pasqualepillitteri.it/fr/news/49353/la-chine-presente-son-projet-de-loi-sur-l-ia"
+   }
+  },
+  {
+   "texte": "Meta sort Muse Glimmer 1.5, un modèle ouvert qui tourne sur un portable avec 32 Go de mémoire.",
+   "source": {
+    "nom": "Geekit",
+    "url": "https://www.geekit.fr/actualites/intelligence-artificielle/6967/muse-glimmer-1-5-meta-propose-un-modele-d-ia-qui-code-hors-ligne-sur-un-mac"
+   }
+  },
+  {
+   "texte": "Claude Opus 5.6 et Sonnet 5.6 arrivent à prix d'API inchangés.",
+   "source": {
+    "nom": "Geekit",
+    "url": "https://www.geekit.fr/actualites/intelligence-artificielle/6966/claude-opus-5-6-et-sonnet-5-6-anthropic-garde-ses-prix-et-ajoute-la-3d"
+   }
+  }
+ ],
+ "apprendre": [
+  {
+   "titre": "Test A/B : vrai signal ou coup de chance ?",
+   "texte": [
+    "Ta nouvelle page convertit à 5 %, l'ancienne à 4 %. Tentant de trancher. Mais avec peu de visiteurs, un tel écart apparaît souvent par hasard.",
+    "L'IA te permet de produire dix variantes en une heure, donc de te tromper dix fois plus vite. Décide du nombre de visiteurs avant de lancer, et n'arrête pas le test au premier bon chiffre."
+   ],
+   "outil": "ab"
+  },
+  {
+   "titre": "Le vrai gain d'un agent se joue à la relecture",
+   "texte": [
+    "Une tâche faite en une minute par l'IA n'est pas gagnée si tu passes huit minutes à la vérifier.",
+    "Pour gagner du temps, choisis des tâches où l'erreur se voit vite et coûte peu. Pour les autres, contrôle un échantillon ou fixe des règles automatiques."
+   ],
+   "outil": "relecture"
+  }
+ ],
+ "atelier": {
+  "titre": "L'audit « que dit l'IA de mon entreprise ? »",
+  "probleme": "Un client peut demander conseil à un assistant avant d'acheter. L'hypothèse à vérifier : beaucoup de petites entreprises ignorent ce qu'il répond à leur sujet, et paieraient pour le savoir.",
+  "client": "Patrons de PME, hôtels, cabinets, commerces en réseau. Et les agences qui les servent.",
+  "etapes": [
+   {
+    "quand": "Ce soir, 30 min",
+    "quoi": "Fais l'audit d'une entreprise que tu connais, à la main, avec trois assistants. Garde les erreurs trouvées."
+   },
+   {
+    "quand": "Demain, 1 h",
+    "quoi": "Crée une page simple avec un seul bouton : « Je veux mon audit »."
+   },
+   {
+    "quand": "Sous 48 h",
+    "quoi": "Montre-la à 20 dirigeants de ton réseau et propose l'audit à 49 €."
+   }
+  ],
+  "seuil": "3 personnes prêtes à payer : continue. Beaucoup de « sympa » mais aucun paiement : change d'offre ou de client.",
+  "prompts": [
+   {
+    "nom": "Créer la page",
+    "texte": "Tu es concepteur de pages de vente. Crée une page web en un seul fichier HTML, en français, adaptée au mobile.\nOffre : un audit à 49 € qui montre à une PME ce que les assistants IA répondent à son sujet, avec les erreurs et 3 corrections prioritaires.\nCible : dirigeant de PME, pressé, peu technique.\nStructure : le problème en une phrase, un exemple clairement marqué comme fictif, ce qui est livré, le prix, un seul bouton « Je veux mon audit ».\nN'invente aucun témoignage, client ou chiffre. Pose-moi au plus 3 questions avant de commencer."
+   },
+   {
+    "nom": "Faire l'audit",
+    "texte": "Entreprise : [nom, ville, activité]. Site : [adresse].\n1. Écris les 8 questions qu'un client poserait à un assistant IA avant d'acheter ici.\n2. Réponds à chacune à partir de recherches web, avec tes sources.\n3. Compare avec le site officiel et liste les erreurs, les oublis et les concurrents cités.\n4. Termine par 3 corrections classées par impact, faisables cette semaine.\nSi tu n'es pas sûr d'une information, dis-le."
+   },
+   {
+    "nom": "Attaquer l'idée",
+    "texte": "Joue le patron sceptique d'une PME de 15 personnes. Je te vends un audit à 49 € sur ce que les IA disent de ton entreprise.\nPose-moi tes objections une par une et attends ma réponse à chaque fois. Ne sois pas complaisant.\nAprès 6 échanges, sors du rôle : dis-moi si tu aurais payé, pourquoi, et ce que je dois changer en priorité."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Page A : 40 ventes sur 1 000 visiteurs. Page B : 50 sur 1 000. Que fais-tu ?",
+   "choix": [
+    "Je garde B, elle gagne",
+    "Je continue le test",
+    "Je garde A, par prudence"
+   ],
+   "bonne": 1,
+   "explication": "L'écart peut encore venir du hasard. À ces taux, il faut plutôt compter 3 500 visiteurs par page."
+  },
+  {
+   "question": "Qu'affiche ce code ?",
+   "code": "const leads = [\"meta\", \"google\", \"meta\"];\nleads.filter(s => s === \"meta\").length",
+   "choix": [
+    "2",
+    "[\"meta\", \"meta\"]",
+    "3"
+   ],
+   "bonne": 0,
+   "explication": "filter garde les éléments qui remplissent la condition, length les compte. Tu viens de compter tes leads venus de Meta."
+  },
+  {
+   "question": "Ton produit IA est-il un produit ou une simple fonctionnalité ? Le bon signe :",
+   "choix": [
+    "Il a le plus d'options",
+    "Il devient plus utile quand les modèles progressent",
+    "Il a été lancé en premier"
+   ],
+   "bonne": 1,
+   "explication": "Si chaque nouveau modèle te renforce au lieu de te remplacer, tu es du bon côté. C'est le test proposé dans l'actu Entreprendre."
+  },
+  {
+   "question": "Une IA répond à tes clients. Comment protéger un code promo interne ?",
+   "choix": [
+    "Lui interdire de le donner",
+    "Ajouter un filtre antispam",
+    "Ne jamais le lui montrer"
+   ],
+   "bonne": 2,
+   "explication": "Une consigne se contourne, un filtre se trompe. Une information absente ne peut pas fuiter."
+  }
+ ],
+ "wagons": {
+  "consigne": "Remets en ordre cette fonction Python. Elle calcule combien te coûte un nouveau client. Chaque ligne est traduite en français.",
+  "lignes": [
+   "def cout_par_client(budget, clients):",
+   "    if clients == 0:",
+   "        return None",
+   "    cout = budget / clients",
+   "    return round(cout, 2)"
+  ],
+  "sens": [
+   "On nomme le calcul et ce qu'il lui faut",
+   "S'il n'y a aucun client…",
+   "…on s'arrête là, sans résultat",
+   "Sinon, on divise le budget par les clients",
+   "On rend le résultat, arrondi au centime"
+  ],
+  "ordres": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  ],
+  "melange": [
+   3,
+   0,
+   4,
+   2,
+   1
+  ],
+  "explication": "On vérifie le cas « zéro client » avant de diviser, sinon le programme plante. Pense aux cas limites quand tu relis le code d'une IA."
+ },
+ "defi": {
+  "titre": "Fabrique tes liens de campagne",
+  "consigne": "Écris une fonction qui ajoute le suivi à un lien. Le nom de campagne doit finir en minuscules, avec des tirets à la place des espaces : « Soldes Hiver » devient soldes-hiver.",
+  "fonction": "lienSuivi",
+  "depart": "function lienSuivi(url, source, campagne) {\n  // Il manque le nettoyage de la campagne\n  return url + \"?utm_source=\" + source\n    + \"&utm_campaign=\" + campagne;\n}",
+  "tests": [
+   {
+    "entree": [
+     "https://monsite.fr",
+     "linkedin",
+     "lancement"
+    ],
+    "attendu": "https://monsite.fr?utm_source=linkedin&utm_campaign=lancement"
+   },
+   {
+    "entree": [
+     "https://monsite.fr",
+     "newsletter",
+     "Soldes Hiver"
+    ],
+    "attendu": "https://monsite.fr?utm_source=newsletter&utm_campaign=soldes-hiver"
+   },
+   {
+    "entree": [
+     "https://monsite.fr/offre",
+     "instagram",
+     "Black Friday 2027"
+    ],
+    "attendu": "https://monsite.fr/offre?utm_source=instagram&utm_campaign=black-friday-2027"
+   }
+  ],
+  "indice": "campagne.toLowerCase() met en minuscules. Ajoute ensuite .replaceAll(\" \", \"-\") pour remplacer tous les espaces.",
+  "prompt": "Je débute en code. Voici une fonction JavaScript lienSuivi(url, source, campagne) qui ajoute utm_source et utm_campaign à un lien. Je veux que la campagne soit en minuscules, avec des tirets à la place des espaces. Donne-moi la fonction complète, explique chaque ligne en français simple, puis propose-moi un cas qui pourrait la casser.",
+  "solution": "function lienSuivi(url, source, campagne) {\n  const nom = campagne.toLowerCase().replaceAll(\" \", \"-\");\n  return url + \"?utm_source=\" + source\n    + \"&utm_campaign=\" + nom;\n}"
+ }
+}
