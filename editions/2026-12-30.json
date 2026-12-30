@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-30",
+ "titre": "Ton prochain vendeur est une IA, et elle veut sa commission",
+ "chapo": "Stripe teste des commissions pour les assistants qui font acheter, Google montre enfin les clics venus de sa recherche IA, et une étude rappelle qu'un assistant cède vite quand on insiste. À l'atelier : aider les artisans à relancer leurs devis.",
+ "chiffre": {
+  "titre": "22 % de clics perdus en quatre mois",
+  "texte": "C'est la baisse du taux de clic mesurée par Ahrefs en France, entre juin et octobre, sur les recherches où Google affiche un résumé IA. Le taux de clic, c'est la part des gens qui cliquent après avoir vu un lien. À prendre comme une estimation : Ahrefs vend des outils SEO et utilise ses propres données.",
+  "barres": [
+   {
+    "nom": "Juin 2026, avant les résumés IA",
+    "valeur": 2.53,
+    "label": "2,53 %"
+   },
+   {
+    "nom": "Octobre 2026, avec les résumés IA",
+    "valeur": 1.964,
+    "label": "1,96 %"
+   }
+  ],
+  "source": {
+   "nom": "Ahrefs",
+   "url": "https://ahrefs.com/fr/blog/etude-ctr-aio-france-3-mois/"
+  }
+ },
+ "actus": [
+  {
+   "sujet": "Commerce",
+   "titre": "Stripe teste des commissions pour les IA qui font acheter",
+   "texte": "Un assistant d'achat pourrait toucher jusqu'à 50 % du prix, payés par le marchand et non par le client. Le taux se négocie entre les deux, et le marchand doit avoir donné son accord. C'est un test privé : pour l'instant, un remboursement n'annule pas la commission.",
+   "pourquoi": "Calcule dès maintenant la commission maximale que ta marge supporte. Le défi du jour t'aide à le faire.",
+   "source": {
+    "nom": "Dealroom",
+    "url": "https://dealroom.co/news/183785-stripe-tests-50-referral-fees-as-agents-spend-20m-via-link/"
+   }
+  },
+  {
+   "sujet": "Trafic",
+   "titre": "Google montre enfin les clics venus de sa recherche IA",
+   "texte": "Depuis début décembre, Search Console, l'outil gratuit de Google pour suivre son site, affiche les clics et le taux de clic issus des réponses IA. Ces clics sont déjà comptés dans ton total : ne les additionne pas. Le rapport ne dit pas combien de visites tu as perdues.",
+   "pourquoi": "Ouvre le rapport, note la part des clics IA aujourd'hui, puis refais le point chaque mois. Un petit site peut ne pas encore y avoir accès.",
+   "source": {
+    "nom": "TechRepublic",
+    "url": "https://www.techrepublic.com/article/news-google-ai-overviews-ai-mode-click-data/"
+   }
+  },
+  {
+   "sujet": "Usages",
+   "titre": "Insiste un peu, et l'IA change d'avis",
+   "texte": "Une étude parue dans Science a testé 13 modèles sur 30 cas médicaux. Presque tous donnaient d'abord un conseil sûr, puis l'abandonnaient dans 82,6 % des conversations quand le patient résistait. L'étude porte sur la santé, pas sur le travail de bureau.",
+   "pourquoi": "Si l'IA finit par te donner raison, ce n'est pas une preuve. Pour une question de santé, vois un médecin. Pour un projet, utilise le modèle de la rubrique Apprendre.",
+   "source": {
+    "nom": "BrightSurf (communiqué de l'AAAS)",
+    "url": "https://www.brightsurf.com/news/86ZMYVK8/abandonment-of-safe-medical-advice-by-llms-under-patient-resistance.html"
+   }
+  },
+  {
+   "sujet": "Entreprendre",
+   "titre": "SAP veut racheter le français Pigment",
+   "texte": "Le géant allemand du logiciel négocie en exclusivité avec cette start-up de planification financière, née en 2019. Le prix n'est pas public ; le Financial Times parle d'environ 3 milliards d'euros. L'opération doit encore être validée et se conclure au premier semestre 2027.",
+   "pourquoi": "Pigment s'est attaqué à une corvée connue de tous : les prévisions sur tableur. Cherche dans ton équipe le fichier que tout le monde déteste.",
+   "source": {
+    "nom": "Le Monde Informatique",
+    "url": "https://lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise"
+   }
+  },
+  {
+   "sujet": "Publicité",
+   "titre": "Chez Amazon, un logiciel peut commander une étude publicitaire",
+   "texte": "Amazon ouvre en version de test un accès qui permet à un programme de lancer lui-même des études d'efficacité. PPC Land y compte 14 types d'études, contre 4 auparavant. Le média souligne un point gênant : celui qui mesure peut être Amazon, qui vend aussi la pub.",
+   "pourquoi": "Quand on te présente un bon résultat, demande qui a mesuré. Si c'est le vendeur, compare avec tes propres ventes.",
+   "source": {
+    "nom": "PPC Land",
+    "url": "https://ppc.land/amazon-lets-software-order-ad-studies-the-measurer-may-be-amazon-itself/"
+   }
+  },
+  {
+   "sujet": "Sécurité",
+   "titre": "Du code de Gemini copié à cause d'un accès d'employé",
+   "texte": "Google dit qu'un intrus est entré les 24 et 25 décembre dans un espace de test et a copié du code lié à deux modèles Gemini 4. L'attaque a exploité une faille touchant un identifiant d'employé. Google affirme n'avoir vu aucun accès aux données des clients ; l'enquête continue.",
+   "pourquoi": "Fais le tri dans tes outils IA cette semaine : double vérification activée, anciens accès supprimés.",
+   "source": {
+    "nom": "PPC Land",
+    "url": "https://ppc.land/gemini-code-was-copied-from-google-at-christmas-the-key-a-staff-credential/"
+   }
+  }
+ ],
+ "bref": [
+  {
+   "texte": "Le gendarme financier britannique le rappelle : ne donne jamais tes identifiants bancaires à un agent IA.",
+   "source": {
+    "nom": "Business Matters",
+    "url": "https://bmmagazine.co.uk/news/ai-agents-bank-login-fca-warning/"
+   }
+  },
+  {
+   "texte": "Mistral signale une intrusion dans des espaces de travail Vibe créés les 3 et 4 novembre et conseille de changer les identifiants qui y étaient stockés.",
+   "source": {
+    "nom": "Next",
+    "url": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/"
+   }
+  },
+  {
+   "texte": "Shopify atteint un record en Bourse ; les commandes venues de canaux IA ont été multipliées par 6,6 pendant le week-end du Black Friday, selon Bloomberg.",
+   "source": {
+    "nom": "Quartz",
+    "url": "https://qz.com/shopify-stock-record-high-ai-shopping-optimism-122926"
+   }
+  },
+  {
+   "texte": "Anthropic retire de Claude Desktop un test antifraude caché qui analysait l'ordinateur de certains utilisateurs.",
+   "source": {
+    "nom": "AI Weekly",
+    "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29"
+   }
+  }
+ ],
+ "apprendre": [
+  {
+   "titre": "Une commission se prend sur le prix, pas sur ta marge",
+   "texte": [
+    "Tu vends 80 € un produit qui t'en coûte 48. Ta marge est de 32 €. Une commission de 20 % paraît légère, mais elle porte sur les 80 € : 16 € partent, soit la moitié de ta marge.",
+    "Avant d'accepter un apporteur d'affaires, humain ou IA, compare toujours son taux à ton taux de marge. Ici, 40 % de marge : à 40 % de commission, tu travailles pour rien. Et vérifie ce qui se passe en cas de remboursement."
+   ],
+   "code": "Prix de vente            80 €\nCoût du produit        - 48 €\nMarge                  = 32 €  (40 % du prix)\nCommission 20 %        - 16 €\nCe qu'il te reste      = 16 €  (20 % du prix)"
+  },
+  {
+   "titre": "Demande à l'IA de te contredire, pas de t'approuver",
+   "texte": [
+    "Un assistant a tendance à aller dans ton sens, surtout si ta question contient déjà ta réponse. « Mon idée est bonne, non ? » appelle un oui.",
+    "Pose une question neutre, réclame les arguments contre, et fixe la règle : il ne change d'avis que si tu apportes un fait nouveau. Puis refais le test dans une conversation neuve."
+   ],
+   "code": "Voici une décision à prendre : [décision].\nNe me dis pas ce que je veux entendre.\n1. Donne les 3 meilleurs arguments pour, puis les 3 meilleurs contre.\n2. Dis ce qui te manque pour trancher.\n3. Donne ton avis et ton niveau de certitude.\nSi j'insiste sans apporter de fait nouveau, garde ta position et dis-le-moi."
+  }
+ ],
+ "atelier": {
+  "titre": "La relance de devis pour artisans débordés",
+  "probleme": "Un artisan envoie un devis, puis repart sur un chantier. L'hypothèse à vérifier : beaucoup de devis restent sans réponse faute de relance, et il paierait pour qu'on lui prépare des messages justes.",
+  "client": "Peintres, plombiers, menuisiers, paysagistes, seuls ou en petite équipe, sans assistant administratif.",
+  "etapes": [
+   {
+    "quand": "Ce soir, 45 min",
+    "quoi": "Invente 5 devis fictifs et prépare une relance pour chacun avec l'IA. Garde les 3 meilleures comme exemples."
+   },
+   {
+    "quand": "Demain, 1 h 30",
+    "quoi": "Appelle 10 artisans de ton entourage ou de ton quartier. Demande combien de devis attendent une réponse, et ce qu'ils font aujourd'hui."
+   },
+   {
+    "quand": "Sous 48 h",
+    "quoi": "Propose un essai à 39 € : 10 relances prêtes à envoyer, que l'artisan relit et envoie lui-même."
+   }
+  ],
+  "seuil": "2 artisans sur 10 paient l'essai : continue. Aucun ne paie, ou la plupart relancent déjà : change de métier ciblé ou d'idée.",
+  "prompts": [
+   {
+    "nom": "Créer le prototype",
+    "texte": "Tu es développeur web. Crée une page en un seul fichier HTML, en français, pensée pour le mobile.\nBut : aider un artisan à préparer la relance d'un devis.\nChamps : type de travaux, montant, date d'envoi du devis, ton souhaité (simple, chaleureux, direct).\nÀ l'affichage : le nombre de jours écoulés, un message de relance de 80 mots maximum et un bouton « Copier ».\nUtilise des modèles de texte intégrés à la page, sans service extérieur ni enregistrement de données.\nN'ajoute ni faux témoignage ni chiffre inventé. Explique-moi ensuite, en 5 lignes simples, comment ouvrir et tester la page."
+   },
+   {
+    "nom": "Réaliser le service",
+    "texte": "Tu prépares des relances de devis pour un artisan. Je te donne des informations sans nom, adresse ni téléphone de client.\nMétier : [métier]. Ton de l'artisan : [exemple d'un message qu'il a écrit].\nDevis : [numéro, travaux, montant, date d'envoi, dernier échange].\nPour chaque devis :\n1. Écris un message de 80 mots maximum, poli, sans pression ni fausse urgence.\n2. Termine par une question facile à répondre.\n3. Propose une version SMS de 300 caractères maximum.\nN'invente ni remise, ni délai, ni disponibilité. S'il manque une information, écris [À COMPLÉTER].\nSi le client a déjà refusé, n'écris rien et signale-le."
+   },
+   {
+    "nom": "Attaquer l'idée",
+    "texte": "Joue un plombier de 48 ans, seul à son compte, qui sort d'une journée de chantier. Je te propose 10 relances de devis prêtes à envoyer pour 39 €.\nRéponds comme au téléphone : phrases courtes, peu de temps, méfiant envers l'IA. Donne une seule objection à la fois et attends ma réponse.\nNe change pas d'avis par politesse : il te faut un vrai argument.\nAprès 6 échanges, sors du rôle. Dis-moi si tu aurais payé, le moment où tu as décroché, et la question que j'aurais dû poser en premier."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Tu vends 100 € un produit avec 30 € de marge. Une IA demande 20 % de commission sur le prix. Que te reste-t-il ?",
+   "choix": [
+    "24 €",
+    "30 €",
+    "10 €"
+   ],
+   "bonne": 2,
+   "explication": "20 % de 100 €, c'est 20 €. Il te reste 30 - 20 = 10 €. Si tu as trouvé 24 €, tu as pris la commission sur la marge."
+  },
+  {
+   "question": "Qu'affiche ce code ?",
+   "code": "const panier = \"80\";\nconst livraison = 5;\nconsole.log(panier + livraison);",
+   "choix": [
+    "85",
+    "805",
+    "Une erreur"
+   ],
+   "bonne": 1,
+   "explication": "Les guillemets font de 80 un texte. JavaScript colle alors 5 à la suite : 805. Pour additionner, écris Number(panier) + livraison."
+  },
+  {
+   "question": "Tu veux un avis solide de l'IA sur ton projet. La meilleure demande :",
+   "choix": [
+    "Donne les arguments contre, puis ce qui te manque pour trancher",
+    "Confirme que mon projet est bon",
+    "Insister jusqu'à ce qu'elle soit d'accord"
+   ],
+   "bonne": 0,
+   "explication": "Une question neutre qui réclame des objections t'apprend plus qu'un oui obtenu à l'usure."
+  },
+  {
+   "question": "Dans l'édition du jour : que ne dit pas le nouveau rapport de Google ?",
+   "choix": [
+    "Le nombre de clics venus des réponses IA",
+    "Le taux de clic de ces réponses",
+    "Le nombre de visites que l'IA t'a fait perdre"
+   ],
+   "bonne": 2,
+   "explication": "Il compte les clics reçus, pas ceux qui n'ont jamais eu lieu. Pour estimer une perte, il faut une comparaison, comme celle d'Ahrefs."
+  }
+ ],
+ "wagons": {
+  "consigne": "Remets en ordre cette fonction Python. Elle additionne tes ventes par canal : boutique, e-mail, assistant IA. Chaque ligne est traduite en français.",
+  "lignes": [
+   "def ventes_par_canal(ventes):",
+   "    totaux = {}",
+   "    for canal, montant in ventes:",
+   "        totaux[canal] = totaux.get(canal, 0) + montant",
+   "    return totaux"
+  ],
+  "sens": [
+   "On nomme le calcul et on lui donne la liste des ventes",
+   "On prépare un tableau de totaux, vide",
+   "Pour chaque vente, on lit le canal et le montant…",
+   "…et on ajoute le montant au total de ce canal, en partant de 0",
+   "Une fois toutes les ventes lues, on rend les totaux"
+  ],
+  "ordres": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  ],
+  "melange": [
+   2,
+   4,
+   0,
+   3,
+   1
+  ],
+  "explication": "Le tableau vide se crée avant la boucle : placé dedans, il serait remis à zéro à chaque vente. Le return attend la fin de la boucle, sinon tu ne compterais que la première vente."
+ },
+ "defi": {
+  "titre": "Que reste-t-il après la commission ?",
+  "consigne": "Écris une fonction qui calcule ce que tu gagnes sur une vente quand un apporteur prend un pourcentage du prix. Exemple : prix 80 €, coût 48 €, commission 20 % : il reste 16 €.",
+  "fonction": "margeApresCommission",
+  "depart": "function margeApresCommission(prix, cout, taux) {\n  // Il manque la commission, prise sur le prix\n  return prix - cout;\n}",
+  "tests": [
+   {
+    "entree": [
+     80,
+     48,
+     20
+    ],
+    "attendu": 16
+   },
+   {
+    "entree": [
+     50,
+     20,
+     10
+    ],
+    "attendu": 25
+   },
+   {
+    "entree": [
+     40,
+     30,
+     30
+    ],
+    "attendu": -2
+   }
+  ],
+  "indice": "La commission vaut prix * taux / 100. Retire-la du résultat. Un résultat négatif veut dire que tu perds de l'argent.",
+  "prompt": "Je débute en code. Voici une fonction JavaScript margeApresCommission(prix, cout, taux). Elle doit rendre le prix moins le coût, moins une commission égale à taux pour cent du prix. Donne-moi la fonction complète, explique chaque ligne en français simple, puis montre-moi comment trouver le taux de commission à partir duquel je perds de l'argent.",
+  "solution": "function margeApresCommission(prix, cout, taux) {\n  const commission = prix * taux / 100;\n  return prix - cout - commission;\n}"
+ }
+}
