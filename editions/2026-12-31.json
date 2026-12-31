@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-31",
+ "titre": "L'IA écrit ta pub, et tes clients le remarquent",
+ "chapo": "Trois consommateurs sur quatre disent décrocher quand une marque sonne trop IA. Brancher un agent sur ses campagnes a un coût qu'on oublie, et une boutique a presque disparu de Google. À l'atelier : un livret d'accueil pour les gîtes, à tester en 48 heures.",
+ "chiffre": {
+  "titre": "86 % de clics Google en moins",
+  "texte": "C'est la chute annoncée par le blog finance Of Dollars And Data entre janvier 2025 et novembre 2026. Son auteur accuse les résumés IA de Google. Prudence : c'est un seul site, ces résumés existaient déjà avant la baisse, et le chiffre de novembre est un calcul de PPC Land.",
+  "barres": [
+   {
+    "nom": "Janvier 2025",
+    "valeur": 83324,
+    "label": "83 324 clics"
+   },
+   {
+    "nom": "Janvier 2026",
+    "valeur": 32773,
+    "label": "32 773 clics"
+   },
+   {
+    "nom": "Novembre 2026, estimation",
+    "valeur": 11700,
+    "label": "environ 11 700 clics"
+   }
+  ],
+  "source": {
+   "nom": "PPC Land",
+   "url": "https://ppc.land/after-534-posts-a-finance-blog-loses-86-of-its-google-clicks/"
+  }
+ },
+ "actus": [
+  {
+   "sujet": "Marketing",
+   "titre": "74 % des consommateurs décrochent quand ça sonne trop IA",
+   "texte": "C'est le résultat d'une enquête Canva et Harris Poll auprès de 2 827 personnes dans sept pays. Et 79 % disent préférer un contenu qui paraît fait par un humain. Ce sont des déclarations, pas des achats mesurés, et Canva vend des outils de création.",
+   "pourquoi": "Garde l'IA pour les idées et le premier jet. Ajoute ensuite ce qu'elle n'a pas : une vraie photo, un vrai client, un détail vécu.",
+   "source": {
+    "nom": "The Next Web",
+    "url": "https://thenextweb.com/news/small-business-ai-ads-canva-survey-consumers"
+   }
+  },
+  {
+   "sujet": "Outils",
+   "titre": "Brancher l'IA sur tes pubs est gratuit, la faire travailler non",
+   "texte": "Google, Meta ou Amazon laissent un assistant IA se connecter aux comptes publicitaires, souvent sans frais. Mais chaque question consomme du texte, facturé par le fournisseur du modèle. PPC Land estime 440 questions par mois entre 63 et 505 dollars selon le modèle, sans remise, à partir d'un test de Skai, qui vend un outil concurrent.",
+   "pourquoi": "Avant de brancher un agent, compte tes questions par mois et fixe un plafond de dépense. Le défi du jour fait le calcul.",
+   "source": {
+    "nom": "PPC Land",
+    "url": "https://ppc.land/connecting-ai-to-ad-accounts-is-free-the-meter-starts-after-that/"
+   }
+  },
+  {
+   "sujet": "Trafic",
+   "titre": "De 352 000 pages sur Google à une seule",
+   "texte": "Un vendeur de pièces détachées, resté anonyme, a vu Google retirer presque tout son site en 2026. Ses commandes mensuelles venues de Google seraient passées de 680 à une centaine. Un consultant soupçonne un filtre contre les pages produites en masse ; Google n'a rien confirmé.",
+   "pourquoi": "Publier 1 000 pages écrites par l'IA est facile, et risqué. Commence par 10 pages vraiment utiles, et garde un autre canal que Google.",
+   "source": {
+    "nom": "PPC Land",
+    "url": "https://ppc.land/google-listed-352-000-of-a-shops-pages-now-it-lists-one/"
+   }
+  },
+  {
+   "sujet": "Service client",
+   "titre": "En Corée du Sud, on pourra raccrocher au nez des agents IA",
+   "texte": "Des assistants IA y téléphonent à la place de leurs utilisateurs, et les standards publics saturent. Une consigne de l'État permet de raccrocher si l'IA ne se présente pas, ou si elle rappelle au moins trois fois pour le même sujet. Elle vise les services publics et doit s'appliquer début janvier.",
+   "pourquoi": "Des IA pourraient un jour appeler ton entreprise aussi. Écris une règle simple : ce qu'on leur répond, et ce qui exige un humain.",
+   "source": {
+    "nom": "PPC Land",
+    "url": "https://ppc.land/whos-calling-please-south-koreas-public-staff-may-hang-up-on-ai-agents/"
+   }
+  },
+  {
+   "sujet": "Entreprendre",
+   "titre": "Pourquoi des start-up IA ont fermé en 2026",
+   "texte": "Un média indien recense les arrêts de l'année. Ollie dit avoir peiné à se distinguer et à lever assez d'argent ; Alle a changé six fois de direction sans trouver de modèle rentable. NeuroPixel a souffert d'un gros client qui n'a pas payé.",
+   "pourquoi": "Pour ton projet, vérifie trois choses tôt : en quoi tu es différent, qui paie, et ce qui se passe si ton plus gros client part.",
+   "source": {
+    "nom": "Analytics India Magazine",
+    "url": "https://analyticsindiamag.com/ai-features/the-ai-graveyard-startups-that-shut-down-and-big-tech-products-that-fell-short-in-2026?_r=1796610576355"
+   }
+  },
+  {
+   "sujet": "Régulation",
+   "titre": "« Vous parlez à une IA » : qui doit le dire en Europe ?",
+   "texte": "Un cabinet d'avocats fait le point sur la loi européenne. Avec un chatbot standard, l'obligation pèse d'abord sur son fournisseur ; si tu crées le tien sous ton nom, elle peut devenir la tienne. Au 10 décembre, la France n'avait pas encore désigné par la loi l'autorité de contrôle.",
+   "pourquoi": "Ouvre le chatbot de ton site et vérifie que la mention apparaît dès le premier message. Pour un cas précis, demande à un juriste.",
+   "source": {
+    "nom": "LegalProTech",
+    "url": "https://legalprotech.fr/ai-act-decembre-2026-calendrier-transparence-sensibilisation/"
+   }
+  }
+ ],
+ "bref": [
+  {
+   "texte": "Des ingénieurs de SpaceX auraient utilisé en secret les modèles d'Anthropic pour entraîner Grok, selon le New York Times ; leur accès a été coupé.",
+   "source": {
+    "nom": "Reuters, via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+   }
+  },
+  {
+   "texte": "Une entreprise peut changer son nom affiché dans ChatGPT une fois tous les 60 jours, si l'option lui est proposée : relis avant de valider.",
+   "source": {
+    "nom": "PPC Land",
+    "url": "https://ppc.land/businesses-can-now-rename-themselves-in-chatgpt-once-every-60-days/"
+   }
+  },
+  {
+   "texte": "Shopify montre désormais, produit par produit, les visites, les ajouts au panier et les achats.",
+   "source": {
+    "nom": "Practical Ecommerce",
+    "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-30-2026"
+   }
+  },
+  {
+   "texte": "Google teste des résumés écrits par l'IA pour présenter chaque annonceur dans ses réponses IA, rapporte une newsletter spécialisée.",
+   "source": {
+    "nom": "Comms & Coded",
+    "url": "https://commsencoded.substack.com/p/weekly-news-sweep-dec-30-2026"
+   }
+  }
+ ],
+ "apprendre": [
+  {
+   "titre": "Le jeton, l'unité qui fait ta facture d'IA",
+   "texte": [
+    "Un modèle découpe le texte en petits morceaux, les jetons (tokens en anglais). Quand tu passes par un abonnement, tu ne les vois pas. Quand un outil ou un agent appelle le modèle directement, tu paies au jeton lu et au jeton écrit.",
+    "Le piège : un agent relit beaucoup de choses à chaque question, comme la liste de ses outils ou l'historique. Pour payer moins, branche moins d'outils, repars d'une conversation neuve et réserve le modèle le plus cher aux tâches difficiles."
+   ],
+   "code": "Exemple fictif, texte lu seulement\nQuestions par mois           100\nJetons lus par question   50 000\nTotal                  5 000 000 jetons\nPrix du million              3 $\nCoût du mois                15 $"
+  },
+  {
+   "titre": "Audience louée, audience à toi",
+   "texte": [
+    "Tes visiteurs venus de Google ou d'Instagram sont une audience louée : si la plateforme change ses règles, ils disparaissent. Une liste e-mail, constituée avec l'accord des gens, est à toi : tu peux leur écrire directement.",
+    "Le but n'est pas de quitter Google. C'est de transformer une partie des visites en contacts. Suis un seul taux : inscrits divisés par visiteurs. Et donne une vraie raison de s'inscrire."
+   ],
+   "code": "Le point du mois, à copier\nPart des ventes venues du premier canal : __ %\nVisiteurs du site : __\nNouveaux inscrits : __\nTaux d'inscription : inscrits / visiteurs x 100 = __ %\nSi le premier canal s'arrête demain, je peux joindre : __ clients"
+  }
+ ],
+ "atelier": {
+  "titre": "Le livret d'accueil qui répond aux voyageurs",
+  "probleme": "Le Wi-Fi, le chauffage, les poubelles, l'heure de départ. L'hypothèse à vérifier : les propriétaires de gîtes répondent sans cesse aux mêmes questions, et paieraient pour un livret clair en deux langues.",
+  "client": "Propriétaires de gîtes, chambres d'hôtes et meublés de tourisme, avec un à trois logements et sans conciergerie.",
+  "etapes": [
+   {
+    "quand": "Ce soir, 45 min",
+    "quoi": "Crée le livret d'un gîte fictif avec le premier prompt. Teste-le sur ton téléphone, puis fais relire la version anglaise."
+   },
+   {
+    "quand": "Demain, 1 h 30",
+    "quoi": "Appelle 10 propriétaires que tu connais ou qu'on te présente. Demande les questions reçues au dernier séjour, et ce qu'ils envoient aujourd'hui."
+   },
+   {
+    "quand": "Sous 48 h",
+    "quoi": "Propose un livret à 45 €, en français et en anglais, avec une correction incluse. Le propriétaire valide tout avant l'envoi."
+   }
+  ],
+  "seuil": "2 propriétaires sur 10 paient : continue. Aucun ne paie, ou la plupart ont déjà un livret qui leur suffit : change de client ou d'idée.",
+  "prompts": [
+   {
+    "nom": "Créer le prototype",
+    "texte": "Tu es développeur web. Crée une page en un seul fichier HTML, pensée pour le mobile : le livret d'accueil d'un gîte fictif.\nRubriques : arrivée, Wi-Fi, chauffage, cuisine, poubelles, départ, urgences.\nEn haut : un bouton français / anglais et un champ de recherche qui filtre les rubriques.\nMets toutes les informations dans un seul bloc facile à modifier, en haut du code.\nN'utilise aucun service extérieur et n'enregistre aucune donnée. N'affiche ni code d'accès, ni vraie adresse, ni faux avis.\nExplique-moi ensuite, en 5 lignes simples, comment ouvrir la page et changer les textes."
+   },
+   {
+    "nom": "Réaliser le service",
+    "texte": "Tu rédiges le livret d'accueil d'un logement de vacances à partir des notes du propriétaire.\nNotes : [coller les notes, sans code d'accès ni mot de passe].\nQuestions déjà posées par des voyageurs : [liste, sans aucun nom].\n1. Classe les informations par rubrique : arrivée, Wi-Fi, chauffage, cuisine, poubelles, départ, urgences.\n2. Écris des phrases courtes, une consigne par phrase.\n3. Donne la version française, puis la version anglaise.\n4. Termine par la liste des questions des voyageurs restées sans réponse.\nN'invente rien. S'il manque une information, écris [À COMPLÉTER]. Pour la sécurité, le gaz et l'électricité, recopie la consigne du propriétaire et signale-la comme à vérifier."
+   },
+   {
+    "nom": "Attaquer l'idée",
+    "texte": "Joue une propriétaire de deux gîtes en Bretagne, 57 ans. Je te propose un livret d'accueil numérique en français et en anglais pour 45 €.\nTu as déjà un classeur papier dans l'entrée et tu réponds aux voyageurs par message. Tu te demandes pourquoi payer.\nDonne une seule objection à la fois, en phrases courtes, et attends ma réponse. Ne cède que devant un argument concret.\nAprès 6 échanges, sors du rôle. Dis-moi si tu aurais payé, quel argument a le mieux marché, et quel autre problème de ton quotidien vaudrait plus de 45 €."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Une question à ton agent IA coûte 0,40 €. Cinq collègues en posent 10 par jour, 20 jours par mois. Quel budget mensuel ?",
+   "choix": [
+    "40 €",
+    "400 €",
+    "2 000 €"
+   ],
+   "bonne": 1,
+   "explication": "5 x 10 x 20 = 1 000 questions. À 0,40 € l'une, cela fait 400 €. Un petit prix devient vite une vraie ligne de budget."
+  },
+  {
+   "question": "Google change ses règles et ton trafic s'effondre. Qui peux-tu encore joindre directement ?",
+   "choix": [
+    "Les inscrits à ta liste e-mail",
+    "Les visiteurs venus de Google",
+    "Les gens qui ont vu ta publicité"
+   ],
+   "bonne": 0,
+   "explication": "Les inscrits t'ont donné leur adresse et leur accord. Pour les autres, tu dépends d'une plateforme."
+  },
+  {
+   "question": "Qu'affiche ce code ?",
+   "code": "let total = 0;\nfor (const vente of [100, 50, 25]) {\n  if (vente >= 50) total += vente;\n}\nconsole.log(total);",
+   "choix": [
+    "100",
+    "175",
+    "150"
+   ],
+   "bonne": 2,
+   "explication": "Le code n'ajoute que les ventes de 50 ou plus : 100 + 50 = 150. Le signe >= veut dire « supérieur ou égal », donc 50 compte."
+  },
+  {
+   "question": "Dans l'édition du jour : que sait-on de la boutique presque disparue de Google ?",
+   "choix": [
+    "Google a confirmé une sanction pour contenu IA",
+    "La cause est une hypothèse, Google n'a rien confirmé",
+    "Elle a retrouvé toutes ses pages"
+   ],
+   "bonne": 1,
+   "explication": "Le filtre contre les pages produites en masse est la piste d'un consultant. Une piste sérieuse n'est pas une preuve."
+  }
+ ],
+ "wagons": {
+  "consigne": "Remets en ordre cette fonction Python. Elle repère les clients à qui tu n'as pas parlé depuis trop longtemps. Chaque ligne est traduite en français.",
+  "lignes": [
+   "def clients_a_relancer(clients, limite):",
+   "    a_relancer = []",
+   "    for nom, jours in clients:",
+   "        if jours > limite:",
+   "            a_relancer.append(nom)",
+   "    return a_relancer"
+  ],
+  "sens": [
+   "On nomme la fonction : il lui faut les clients et une limite en jours",
+   "On prépare une liste vide",
+   "Pour chaque client, on lit son nom et les jours sans contact…",
+   "…si ce nombre dépasse la limite…",
+   "…on ajoute son nom à la liste",
+   "Une fois tous les clients lus, on rend la liste"
+  ],
+  "ordres": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  ],
+  "melange": [
+   4,
+   1,
+   5,
+   0,
+   3,
+   2
+  ],
+  "explication": "La condition se trouve dans la boucle, car on la vérifie pour chaque client. Les espaces au début des lignes comptent en Python : ils disent ce qui dépend de quoi."
+ },
+ "defi": {
+  "titre": "Combien coûte ton agent IA ?",
+  "consigne": "Écris une fonction qui calcule le coût mensuel d'un agent. Le prix est donné pour un million de jetons. Exemple : 100 questions de 50 000 jetons, à 3 $ le million : 15 $. Arrondis au centime.",
+  "fonction": "coutAgent",
+  "depart": "function coutAgent(questions, jetons, prixMillion) {\n  const total = questions * jetons;\n  // Le prix vaut pour un million de jetons\n  return total * prixMillion;\n}",
+  "tests": [
+   {
+    "entree": [
+     100,
+     50000,
+     3
+    ],
+    "attendu": 15
+   },
+   {
+    "entree": [
+     440,
+     143000,
+     2
+    ],
+    "attendu": 125.84
+   },
+   {
+    "entree": [
+     30,
+     12345,
+     1
+    ],
+    "attendu": 0.37
+   }
+  ],
+  "indice": "Divise le total par 1000000 avant de multiplier par le prix. Pour arrondir au centime : Math.round(cout * 100) / 100.",
+  "prompt": "Je débute en code. Voici une fonction JavaScript coutAgent(questions, jetons, prixMillion). Elle doit calculer le nombre total de jetons, le diviser par un million, multiplier par le prix, puis arrondir au centime. Donne-moi la fonction complète, explique chaque ligne en français simple, puis montre-moi comment ajouter une alerte quand le coût dépasse mon budget.",
+  "solution": "function coutAgent(questions, jetons, prixMillion) {\n  const total = questions * jetons;\n  const cout = total / 1000000 * prixMillion;\n  return Math.round(cout * 100) / 100;\n}"
+ }
+}
