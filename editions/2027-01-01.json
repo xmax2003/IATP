@@ -1,0 +1,281 @@
+{
+ "date": "2027-01-01",
+ "titre": "Un client cherche une alternative ? L'IA cite ton rival",
+ "chapo": "Quand on demande à une IA par quoi remplacer un outil, elle s'appuie souvent sur l'article d'un concurrent. Gemini peut maintenant mettre une campagne Google en pause, et un parcours public gratuit pour se former à l'IA est annoncé ce mois-ci. À l'atelier : une page de comparaison honnête, à tester en 48 heures.",
+ "chiffre": {
+  "titre": "2 clics pour 100 affichages",
+  "texte": "C'est ce que rapportent en moyenne les réponses IA de Google, contre un peu plus de 3 pour les résultats classiques. AccuRanker a étudié près de 84 000 sites, du 11 novembre au 9 décembre 2026. Prudence : un seul mois, les très gros sites pèsent lourd dans la moyenne, et AccuRanker vend des outils de suivi.",
+  "barres": [
+   {
+    "nom": "Résultats classiques",
+    "valeur": 3.31,
+    "label": "3,31 clics pour 100"
+   },
+   {
+    "nom": "Réponses IA de Google",
+    "valeur": 1.99,
+    "label": "1,99 clic pour 100"
+   }
+  ],
+  "source": {
+   "nom": "AccuRanker",
+   "url": "https://www.accuranker.com/blog/state-of-ai-search-traffic-2026/"
+  }
+ },
+ "actus": [
+  {
+   "sujet": "Marketing",
+   "titre": "Ton concurrent écrit la réponse que l'IA donne sur toi",
+   "texte": "Une étude de Growth Memo, avec des données d'AirOps, a posé à sept IA des questions du type « par quoi remplacer cet outil ? ». Dans 57 % des 987 réponses, l'IA citait un article écrit par un concurrent. L'étude porte sur cinq marques, aux États-Unis, et montre un lien, pas une cause.",
+   "pourquoi": "Demande à deux IA « quelles alternatives à [ta marque] ? » et note les sources citées. Si un rival raconte ton histoire, publie ta propre comparaison, honnête et à jour.",
+   "source": {
+    "nom": "The Keyword",
+    "url": "https://www.thekeyword.co/news/ai-citations-competitor-alternatives"
+   }
+  },
+  {
+   "sujet": "Publicité",
+   "titre": "Gemini peut mettre en pause une campagne Google Ads",
+   "texte": "L'assistant de Google sait aussi relancer une campagne et changer son budget quotidien. Il demande ta confirmation avant chaque changement. Pour l'instant, c'est réservé à certains comptes, en anglais, avec un compte Google personnel.",
+   "pourquoi": "Avant de connecter un assistant, vérifie tes droits : il hérite des tiens. Et le déconnecter n'annule pas les changements déjà validés.",
+   "source": {
+    "nom": "The Keyword",
+    "url": "https://www.thekeyword.co/news/gemini-google-ads-campaign-changes"
+   }
+  },
+  {
+   "sujet": "Formation",
+   "titre": "Se former à l'IA : un parcours public gratuit prévu en janvier",
+   "texte": "Le plan « Impulsion IA 2027 » du ministère du Travail prévoit l'ouverture au public d'Explore IA, une plateforme gratuite et sans prérequis. L'IA doit aussi devenir une priorité nationale du CPF, ton compte de formation, à partir du 1er janvier. Ce calendrier date de septembre : nous n'avons pas pu confirmer le jour d'ouverture.",
+   "pourquoi": "Commence par le gratuit avant de dépenser ton CPF. Et méfie-toi si on te démarche : connecte-toi toujours toi-même au site officiel.",
+   "source": {
+    "nom": "Juritravail",
+    "url": "https://www.juritravail.com/Actualite/lia-dans-le-monde-du-travail-ce-que-prevoit-le-gouvernement-dans-son-plan-impulsion-ia-2027/Id/378600"
+   }
+  },
+  {
+   "sujet": "Outils",
+   "titre": "Deux modèles Gemini doublent de prix aujourd'hui",
+   "texte": "Cela touche Gemini 3.6 Flash et 3.8 Flash, quand un outil les appelle par l'API, c'est-à-dire le branchement direct entre logiciels. Le million de jetons lus, ces petits morceaux de texte, passe de 0,75 à 1,50 dollar, et le million écrit de 3,75 à 7,50. L'offre gratuite ne change pas.",
+   "pourquoi": "Si tu as créé un outil avec Gemini, regarde quel modèle il utilise et refais ton calcul de coût. Un fournisseur unique peut changer ta marge du jour au lendemain.",
+   "source": {
+    "nom": "NewsIA",
+    "url": "https://newsia.fr/news/ia-2027-ce-qui-change"
+   }
+  },
+  {
+   "sujet": "Publicité",
+   "titre": "Pubs dans ChatGPT : pas de lien vers Instagram sur ta page",
+   "texte": "OpenAI a mis à jour ses règles le 30 décembre. La page où arrive ta publicité ne doit pas renvoyer vers Instagram, même par une redirection. OpenAI n'a pas précisé si une simple icône en bas de site est concernée.",
+   "pourquoi": "Si tu testes ces publicités, prépare une page dédiée, sans lien Instagram. Elle doit dire clairement qui tu es et ce que tu vends.",
+   "source": {
+    "nom": "The Keyword",
+    "url": "https://www.thekeyword.co/news/chatgpt-ads-instagram-links"
+   }
+  },
+  {
+   "sujet": "Régulation",
+   "titre": "Changer de logiciel en ligne : fin des frais de transfert",
+   "texte": "À partir du 12 janvier, le Data Act européen interdit de facturer le passage d'un fournisseur à un autre. Cela vise l'hébergement de données et les logiciels en ligne, même vendus par des entreprises américaines. Les pénalités de rupture anticipée du contrat restent possibles.",
+   "pourquoi": "Avant de signer un outil IA, pose deux questions : comment je récupère mes données, et que coûte un départ avant la fin du contrat ?",
+   "source": {
+    "nom": "DatacenterDynamics",
+    "url": "https://www.datacenterdynamics.com/en/news/cloud-switching-fees-to-be-prohibited-in-the-eu-from-january-2027/"
+   }
+  }
+ ],
+ "bref": [
+  {
+   "texte": "Les start-up européennes lèveraient 81 milliards de dollars en 2026, contre 50 en 2025, selon une projection du fonds Atomico.",
+   "source": {
+    "nom": "Finyear",
+    "url": "https://finyear.com/start-up-europeennes-81-md-dollars-2026-ia-defense-greentech-en-retrait"
+   }
+  },
+  {
+   "texte": "Plaud, qui vend un enregistreur de réunions avec IA, signale que des enregistrements et résumés d'une partie de ses clients ont été exposés.",
+   "source": {
+    "nom": "AI Weekly",
+    "url": "https://aiweekly.co/ai-news-today"
+   }
+  },
+  {
+   "texte": "La présidente de Signal demande à Apple, Google et Microsoft de laisser les applis refuser l'accès des agents IA aux messages privés.",
+   "source": {
+    "nom": "Gladiacteur",
+    "url": "https://gladiacteur.com/signal-demande-a-apple-google-et-microsoft-de-bloquer-l-acces-des-ia-aux/"
+   }
+  },
+  {
+   "texte": "Mistral propose en version de test Voxtral 3.1, qui transcrit une heure d'audio pour environ 0,21 dollar avec son modèle le moins cher.",
+   "source": {
+    "nom": "Le Journal des Startups",
+    "url": "https://journaldesstartups.fr/articles/mistral-ai-voxtral-3-1-transcription-synthese-vocale-prix-minute/"
+   }
+  }
+ ],
+ "apprendre": [
+  {
+   "titre": "Le point mort : combien vendre pour ne rien perdre",
+   "texte": [
+    "Tes frais fixes tombent même sans aucune vente : abonnements, site, assurance. Chaque vente apporte une marge, c'est-à-dire le prix moins ce que cette vente te coûte. Le point mort est le nombre de ventes où les marges couvrent tout juste les frais fixes.",
+    "Calcule-le avant de te lancer. S'il te faut 200 ventes par mois et que tu connais dix clients possibles, le problème n'est pas ta publicité. C'est ton prix, tes coûts ou ton idée. Pense aussi à compter ton temps."
+   ],
+   "code": "Exemple fictif, par mois\nFrais fixes             600 €\nPrix de vente            50 €\nCoût par vente           20 €\nMarge par vente   50 - 20 = 30 €\nPoint mort     600 / 30 = 20 ventes"
+  },
+  {
+   "titre": "Quelle liberté donner à un agent IA ?",
+   "texte": [
+    "Un agent peut lire, proposer ou agir. Le risque monte à chaque étape : lire un rapport ne casse rien, modifier un budget coûte de l'argent, écrire à un client ne se rattrape pas.",
+    "Pour chaque action, pose deux questions : peut-on revenir en arrière, et combien coûte une erreur ? Facile à annuler et pas cher : laisse-le faire, puis contrôle un échantillon. Sinon, exige une validation humaine, avec un plafond et une trace écrite."
+   ],
+   "code": "Les règles de mon agent, à copier\nIl peut lire : __\nIl peut proposer : __\nIl peut agir seul sur : __\nIl demande mon accord pour : __\nPlafond de dépense par jour : __ €\nQui relit son historique, et quand : __"
+  }
+ ],
+ "atelier": {
+  "titre": "La page « nous ou eux » des petits logiciels",
+  "probleme": "Les acheteurs comparent avant de choisir, et posent de plus en plus la question à une IA. L'hypothèse à vérifier : les petits éditeurs n'ont pas de page de comparaison claire, et paieraient pour en avoir une, honnête et sourcée.",
+  "client": "Petits éditeurs français de logiciels pour professionnels, de 2 à 20 personnes, sans équipe marketing complète.",
+  "etapes": [
+   {
+    "quand": "Ce soir, 1 h",
+    "quoi": "Crée une page qui compare deux logiciels fictifs avec le premier prompt. Vérifie qu'elle dit aussi quand choisir le concurrent."
+   },
+   {
+    "quand": "Demain, 1 h 30",
+    "quoi": "Parle à 8 éditeurs que tu connais ou qu'on te présente. Demande à qui on les compare, et ce qu'ils répondent aujourd'hui."
+   },
+   {
+    "quand": "Sous 48 h",
+    "quoi": "Propose une page à 150 €, avec une source datée par affirmation et une correction incluse. L'éditeur valide tout avant la mise en ligne."
+   }
+  ],
+  "seuil": "2 éditeurs sur 8 paient : continue. Aucun ne paie, ou la plupart ont déjà leur page : change de client ou d'idée.",
+  "prompts": [
+   {
+    "nom": "Créer le prototype",
+    "texte": "Tu es développeur web. Crée une page en un seul fichier HTML, pensée pour le mobile, qui compare deux logiciels de facturation fictifs : Alba et Borée.\nDans l'ordre : un résumé en 3 phrases, un tableau de 6 critères, « Choisis Alba si… », « Choisis Borée si… », 4 questions fréquentes, puis la date de mise à jour.\nAjoute une colonne « source » au tableau, avec des liens d'exemple clairement marqués comme fictifs.\nMets tous les textes dans un seul bloc facile à modifier, en haut du code.\nN'utilise aucun service extérieur, aucun logo, aucune vraie marque et aucun faux avis.\nExplique-moi ensuite, en 5 lignes simples, comment ouvrir la page et changer les textes."
+   },
+   {
+    "nom": "Réaliser le service",
+    "texte": "Tu rédiges une page de comparaison honnête entre deux logiciels.\nMon client : [nom et description].\nLe concurrent : [nom].\nFaits vérifiés, avec lien et date de consultation : [coller la liste].\n1. Choisis les 6 critères les plus utiles à un acheteur.\n2. Remplis un tableau en utilisant seulement les faits fournis, avec la source de chaque case.\n3. Écris « Choisis mon client si… » et « Choisis le concurrent si… », avec 3 raisons concrètes chacun.\n4. Réponds à 4 questions d'acheteurs en 2 phrases.\n5. Termine par la liste de ce qui reste à vérifier.\nN'invente rien. S'il manque un fait, écris [À VÉRIFIER]. Aucun dénigrement, aucun superlatif, aucun avis client. Signale toute phrase à faire relire par un juriste."
+   },
+   {
+    "nom": "Attaquer l'idée",
+    "texte": "Joue le fondateur d'un petit logiciel de planning, 6 salariés. Je te propose une page qui te compare à ton principal concurrent pour 150 €.\nTu sais déjà utiliser une IA pour écrire. Tu as peur de faire de la publicité à ton rival, et d'un courrier de son avocat.\nDonne une seule objection à la fois, en phrases courtes, et attends ma réponse. Ne cède que devant un argument concret.\nAprès 6 échanges, sors du rôle. Dis-moi si tu aurais payé, quel argument a le mieux marché, et quel autre problème vaudrait plus de 150 €."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Tes frais fixes sont de 900 € par mois. Tu vends 70 € un service qui te coûte 25 €. Combien de ventes pour atteindre le point mort ?",
+   "choix": [
+    "13",
+    "36",
+    "20"
+   ],
+   "bonne": 2,
+   "explication": "La marge est de 70 - 25 = 45 € par vente. 900 / 45 = 20 ventes. Diviser par le prix, et non par la marge, donne 13 : c'est l'erreur classique."
+  },
+  {
+   "question": "Quelle action peux-tu confier à un agent sans validation, avec le moins de risque ?",
+   "choix": [
+    "Résumer les résultats d'hier",
+    "Doubler un budget publicitaire",
+    "Écrire à tous tes clients"
+   ],
+   "bonne": 0,
+   "explication": "Lire et résumer ne modifie rien. Une dépense ou un envoi en masse mérite un accord humain. Relis quand même le résumé avant de décider."
+  },
+  {
+   "question": "Qu'affiche ce code ?",
+   "code": "const prix = [10, 20, 30];\nconst doubles = prix.map(p => p * 2);\nconsole.log(doubles[1]);",
+   "choix": [
+    "20",
+    "40",
+    "60"
+   ],
+   "bonne": 1,
+   "explication": "map applique le calcul à chaque prix et donne [20, 40, 60]. En code, on compte à partir de 0 : doubles[1] est donc le deuxième élément, 40."
+  },
+  {
+   "question": "Dans l'édition du jour : que peut-on conclure de l'étude sur les alternatives ?",
+   "choix": [
+    "Publier une comparaison garantit d'être cité",
+    "Les IA refusent de citer les marques",
+    "Les articles de concurrents sont souvent cités, sans preuve de cause"
+   ],
+   "bonne": 2,
+   "explication": "L'étude observe un lien sur cinq marques, aux États-Unis. Elle ne prouve pas que publier une page suffit pour être recommandé."
+  }
+ ],
+ "wagons": {
+  "consigne": "Remets en ordre cette fonction Python. Elle calcule un prix en promotion, sans jamais dépasser 50 % de remise. Chaque ligne est traduite en français.",
+  "lignes": [
+   "def prix_promo(prix, remise):",
+   "    if remise > 50:",
+   "        remise = 50",
+   "    baisse = prix * remise / 100",
+   "    return round(prix - baisse, 2)"
+  ],
+  "sens": [
+   "On nomme la fonction : il lui faut un prix et une remise en pourcentage",
+   "Si la remise demandée dépasse 50…",
+   "…on la ramène à 50",
+   "On calcule combien d'euros on enlève",
+   "On rend le nouveau prix, arrondi au centime"
+  ],
+  "ordres": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  ],
+  "melange": [
+   3,
+   0,
+   4,
+   2,
+   1
+  ],
+  "explication": "Le plafond doit venir avant le calcul. Placé après, il ne servirait à rien : la baisse serait déjà calculée avec la mauvaise remise."
+ },
+ "defi": {
+  "titre": "Combien de ventes pour ne rien perdre ?",
+  "consigne": "Écris une fonction qui calcule le point mort. Exemple : 600 € de frais fixes, un prix de 50 € et un coût de 20 € par vente, cela fait 20 ventes. Arrondis à la vente supérieure. Si chaque vente ne rapporte rien, renvoie null.",
+  "fonction": "pointMort",
+  "depart": "function pointMort(fraisFixes, prix, cout) {\n  const marge = prix - cout;\n  // Et si la marge est nulle ? Et si le résultat n'est pas entier ?\n  return fraisFixes / marge;\n}",
+  "tests": [
+   {
+    "entree": [
+     600,
+     50,
+     20
+    ],
+    "attendu": 20
+   },
+   {
+    "entree": [
+     1000,
+     49,
+     19
+    ],
+    "attendu": 34
+   },
+   {
+    "entree": [
+     500,
+     20,
+     25
+    ],
+    "attendu": null
+   }
+  ],
+  "indice": "Commence par : if (marge <= 0) return null; puis utilise Math.ceil, qui arrondit toujours au nombre entier supérieur.",
+  "prompt": "Je débute en code. Voici une fonction JavaScript pointMort(fraisFixes, prix, cout). Elle doit calculer la marge par vente, renvoyer null si cette marge est nulle ou négative, sinon diviser les frais fixes par la marge et arrondir à l'entier supérieur. Donne-moi la fonction complète, explique chaque ligne en français simple, puis montre-moi comment comparer trois prix de vente.",
+  "solution": "function pointMort(fraisFixes, prix, cout) {\n  const marge = prix - cout;\n  if (marge <= 0) return null;\n  return Math.ceil(fraisFixes / marge);\n}"
+ }
+}
