@@ -1,0 +1,283 @@
+{
+ "date": "2027-01-02",
+ "titre": "Les robots acheteurs passent par ta page produit",
+ "chapo": "Les assistants qui achètent à notre place visitent surtout les pages web ordinaires des boutiques. X ouvre ses campagnes aux IA avec plus de 100 commandes, et Google affiche une étiquette sur des pubs créées par IA en Europe. À l'atelier : un dossier de subvention réutilisable pour les petites associations.",
+ "chiffre": {
+  "titre": "51 % n'ont jamais essayé l'IA au travail",
+  "texte": "C'est la part des petites entreprises françaises qui disent n'avoir jamais utilisé d'outil d'IA pour travailler. Ipsos a interrogé 500 dirigeants ou salariés d'entreprises de 1 à 249 personnes, du 3 au 9 novembre 2026. Prudence : la marge d'erreur est de 5,4 points, et l'étude est commandée par Meta, qui vend des outils d'IA.",
+  "barres": [
+   {
+    "nom": "Jamais utilisée",
+    "valeur": 51,
+    "label": "51 %"
+   },
+   {
+    "nom": "Intégrée au quotidien",
+    "valeur": 28,
+    "label": "28 %"
+   },
+   {
+    "nom": "En cours d'essai",
+    "valeur": 16,
+    "label": "16 %"
+   }
+  ],
+  "source": {
+   "nom": "Ipsos",
+   "url": "https://www.ipsos.com/fr-fr/meta-ia-agentique-petites-entreprises-france"
+  }
+ },
+ "actus": [
+  {
+   "sujet": "E-commerce",
+   "titre": "Achats par IA : Muse, de Meta, fait près d'une commande sur deux",
+   "texte": "Du 25 au 31 décembre, Muse a passé 48 % des commandes d'agents IA repérées par Forter, devant ChatGPT (21 %) et Grok (20 %). Sur 90 jours, 82 % de ces commandes passent par les pages ordinaires des boutiques, sans branchement spécial. Ce sont les données d'un seul vendeur d'outils antifraude, et l'Europe ne pèse que 9 % du total.",
+   "pourquoi": "Pas besoin de chantier technique pour commencer. Vérifie que le prix, le stock, la livraison et les retours sont écrits en toutes lettres sur ta page produit.",
+   "source": {
+    "nom": "Forter",
+    "url": "https://ai.forter.com/ai-shopping-agents"
+   }
+  },
+  {
+   "sujet": "Publicité",
+   "titre": "X donne 101 commandes aux IA pour gérer tes campagnes",
+   "texte": "Claude, ChatGPT ou Grok peuvent se brancher à un compte publicitaire X. Ils disposaient de 23 commandes en août, et de 101 mi-décembre. Une nouvelle campagne reste en brouillon tant qu'on ne l'active pas, mais le guide ne décrit aucune confirmation pour modifier une campagne déjà en ligne.",
+   "pourquoi": "Commence par l'accès en lecture seule, que X propose aussi. Tu peux demander des analyses sans risquer de toucher à un budget.",
+   "source": {
+    "nom": "The Keyword",
+    "url": "https://www.thekeyword.co/news/x-ads-mcp-101-tools"
+   }
+  },
+  {
+   "sujet": "Régulation",
+   "titre": "Pub créée par IA : Google affiche une étiquette en Europe",
+   "texte": "La liste des lieux où Google pose une mention visible sur certaines pubs créées ou retouchées par IA passe de six à huit. L'Union européenne y figure depuis juillet ; la Turquie et la Pennsylvanie s'ajoutent. La mention est seulement visuelle : elle ne couvre pas l'écoute sans écran.",
+   "pourquoi": "Note dès maintenant quels visuels ont été faits ou retouchés avec l'IA. Tu sauras répondre à un client, et tu pourras comparer les résultats avec et sans étiquette.",
+   "source": {
+    "nom": "PPC Land",
+    "url": "https://ppc.land/googles-ai-ad-labels-reach-pennsylvania-and-turkiye-nobody-can-hear-them/"
+   }
+  },
+  {
+   "sujet": "SEO",
+   "titre": "100 000 pages IA à effacer : la réponse de Google",
+   "texte": "Un site a publié plus de 100 000 pages en série, puis a voulu les sortir de Google. Selon John Mueller, de Google, deux méthodes marchent : demander à Google de ne pas les afficher, ou les supprimer. Le nettoyage apparaît avec retard dans les rapports ; ces propos sont rapportés par un consultant SEO.",
+   "pourquoi": "Avant de publier en masse, teste 10 pages vraiment utiles. Produire va vite avec l'IA, nettoyer prend des mois.",
+   "source": {
+    "nom": "Dalin de Graff",
+    "url": "https://dalindegraff.com/blog/removing-ai-content-noindex-404-google"
+   }
+  },
+  {
+   "sujet": "Outils",
+   "titre": "Google ferme certaines régies aux agents non autorisés",
+   "texte": "À partir de janvier, un agent IA ou un navigateur automatique devra avoir l'accord explicite de Google pour entrer dans Ad Manager ou Display & Video 360. Ces outils servent surtout aux éditeurs de sites et aux grandes agences. Google Ads n'est pas dans la liste, mais ses conditions contiennent des limites proches.",
+   "pourquoi": "Demande à ton agence si un robot clique à sa place dans ces outils. La voie recommandée est l'accès officiel prévu pour les logiciels, appelé API.",
+   "source": {
+    "nom": "The Decoder",
+    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+   }
+  },
+  {
+   "sujet": "Stratégie",
+   "titre": "Savoir dire non à un projet IA, avant de le lancer",
+   "texte": "InformatiqueNews rappelle une prévision du cabinet Gartner, faite en 2025 : plus de 40 % des projets d'agents IA seraient abandonnés d'ici fin 2027. C'est une prévision, pas un constat. Le média conseille de fixer les conditions d'arrêt avant le premier test.",
+   "pourquoi": "Écris trois limites avant de démarrer : le résultat minimum, le coût maximum et le taux d'erreur accepté. Et vérifie qu'un outil classique ne suffit pas.",
+   "source": {
+    "nom": "InformatiqueNews",
+    "url": "https://www.informatiquenews.fr/et-si-2027-etait-annee-ou-entreprises-apprenaient-dire-307878"
+   }
+  }
+ ],
+ "bref": [
+  {
+   "texte": "L'ancienne application ChatGPT pour ordinateur, ChatGPT Classic, s'arrête le 30 janvier ; OpenAI indique que l'historique suit dans la nouvelle.",
+   "source": {
+    "nom": "9to5Mac",
+    "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/"
+   }
+  },
+  {
+   "texte": "Anything, qui permettait de créer des applis en décrivant son idée, met son outil hors ligne le 4 janvier, environ un an après avoir levé 11 millions de dollars.",
+   "source": {
+    "nom": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it"
+   }
+  },
+  {
+   "texte": "Selon des chercheurs, les fondateurs seuls ont 42 à 49 % de chances en moins de revendre leur entreprise ou d'entrer en Bourse ; une expérience variée réduit en partie l'écart.",
+   "source": {
+    "nom": "Arizona State University",
+    "url": "https://finance.yahoo.com/small-business/articles/founders-know-heading-2027-asu-174200535.html"
+   }
+  },
+  {
+   "texte": "Dans les résumés IA de Google, la moitié des sites cités un jour ne le sont plus le lendemain, mesure Ahrefs, qui vend des outils SEO ; beaucoup reviennent ensuite.",
+   "source": {
+    "nom": "Ahrefs",
+    "url": "https://ahrefs.com/blog/how-stable-are-ai-citations/"
+   }
+  }
+ ],
+ "apprendre": [
+  {
+   "titre": "La valeur vie client : ce qu'un abonné te rapporte vraiment",
+   "texte": [
+    "Un abonné ne vaut pas son premier paiement. Il vaut la marge qu'il laisse chaque mois, multipliée par le nombre de mois où il reste. Si 10 % de tes abonnés partent chaque mois, ils restent en moyenne environ 10 mois.",
+    "Compare ce montant à ce que tu dépenses pour trouver un client. Si tu dépenses plus, chaque vente te fait perdre de l'argent. Attention : avec peu de clients ou quelques mois de recul, ce calcul reste une estimation fragile."
+   ],
+   "code": "Exemple fictif\nMarge par mois              12 €\nDéparts par mois            10 %\nDurée moyenne   1 / 0,10 =  10 mois\nValeur vie      12 x 10  = 120 €\nCoût pour trouver un client 40 €\nRapport         120 / 40 =   3"
+  },
+  {
+   "titre": "Montre des exemples à l'IA, au lieu de décrire",
+   "texte": [
+    "« Écris dans un ton chaleureux mais pro » veut tout dire et rien dire. Deux ou trois exemples réussis guident souvent mieux l'IA qu'une longue consigne. Elle y repère la longueur, le ton et la structure.",
+    "Choisis des exemples variés, sinon elle copiera le même moule. Ajoute un cas difficile et la réponse que tu attends. Et retire les noms et les données de tes clients avant de coller."
+   ],
+   "code": "Voici 3 exemples du résultat attendu.\n\nEntrée : [message 1]\nSortie : [bonne réponse 1]\n\nEntrée : [message 2, très différent]\nSortie : [bonne réponse 2]\n\nEntrée : [cas difficile]\nSortie : [ce qu'il faut faire]\n\nMême ton et même longueur, sans copier les phrases.\nS'il manque une information, pose-moi la question.\n\nEntrée : [nouveau message]\nSortie :"
+  }
+ ],
+ "atelier": {
+  "titre": "Le dossier de subvention prêt à réutiliser",
+  "probleme": "Chaque demande de subvention repose les mêmes questions : qui êtes-vous, quel projet, quel budget. L'hypothèse à vérifier : les petites associations réécrivent tout à chaque fois, et paieraient pour un dossier de base clair, à adapter ensuite.",
+  "client": "Associations sportives ou culturelles locales, gérées par des bénévoles, qui demandent au moins deux subventions par an.",
+  "etapes": [
+   {
+    "quand": "Ce soir, 1 h",
+    "quoi": "Crée le dossier d'une association fictive avec le premier prompt : présentation, projet, budget, pièces à réunir."
+   },
+   {
+    "quand": "Demain, 1 h 30",
+    "quoi": "Parle à 8 responsables d'associations que tu connais ou qu'on te présente. Demande-leur combien de temps a pris leur dernier dossier."
+   },
+   {
+    "quand": "Sous 48 h",
+    "quoi": "Propose un dossier de base à 90 €, avec une relecture incluse. Prix fixe, jamais un pourcentage, et aucune promesse d'obtenir l'aide."
+   }
+  ],
+  "seuil": "2 associations sur 8 paient : continue. Si toutes trouvent l'idée bonne mais qu'aucune ne paie, change de client ou de problème.",
+  "prompts": [
+   {
+    "nom": "Créer le prototype",
+    "texte": "Tu es développeur web. Crée un outil en un seul fichier HTML, pensé pour le mobile, qui prépare un dossier de subvention pour une association.\nUn formulaire en 4 étapes : l'association, le projet, le public concerné, le budget.\nLe budget a deux tableaux, dépenses et recettes. Calcule les totaux et affiche une alerte s'ils ne sont pas égaux.\nÀ la fin, affiche un dossier propre à imprimer, avec la liste des champs encore vides.\nPréremplis avec une association fictive, Les Foulées du Canal, clairement marquée comme exemple.\nN'enregistre rien, n'utilise aucun service extérieur et aucun logo officiel.\nExplique-moi ensuite, en 5 lignes simples, comment ouvrir l'outil et changer les textes."
+   },
+   {
+    "nom": "Réaliser le service",
+    "texte": "Tu aides une petite association à préparer un dossier de subvention réutilisable.\nL'association : [activité, ville, nombre de membres].\nLe projet : [quoi, pour qui, quand, où].\nLe budget : [dépenses et recettes connues].\nLes critères du financeur : [coller le texte officiel].\n1. Liste d'abord les informations manquantes et pose-moi au plus 8 questions. Attends mes réponses.\n2. Écris ensuite une présentation de 120 mots, le projet en 250 mots, puis 3 résultats mesurables.\n3. Mets le budget en tableau et vérifie que dépenses et recettes sont égales.\n4. Pour chaque critère, indique où le dossier y répond, ou écris [NON COUVERT].\nN'invente aucun chiffre, partenaire ou résultat. S'il manque un fait, écris [À COMPLÉTER]. Phrases courtes, sans jargon."
+   },
+   {
+    "nom": "Attaquer l'idée",
+    "texte": "Joue la trésorière bénévole d'un club de sport de 80 membres. Je te propose un dossier de subvention de base pour 90 €.\nLe club a peu d'argent. Tu as déjà le dossier de l'an dernier, et un neveu qui utilise ChatGPT. Tu as peur qu'un dossier écrit par une IA se voie.\nDonne une seule objection à la fois, en phrases courtes, et attends ma réponse. Ne cède que devant un argument concret.\nAprès 6 échanges, sors du rôle. Dis-moi si tu aurais payé, quelle objection est la plus dangereuse pour mon idée, et quel autre problème de l'association vaudrait plus de 90 €."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Un abonné te laisse 15 € de marge par mois. Chaque mois, 5 % des abonnés partent. Combien rapporte un abonné en moyenne ?",
+   "choix": [
+    "75 €",
+    "300 €",
+    "180 €"
+   ],
+   "bonne": 1,
+   "explication": "1 / 0,05 = 20 mois en moyenne, et 15 x 20 = 300 €. Multiplier 15 par 5 donne 75 : ce calcul mélange un pourcentage et une durée."
+  },
+  {
+   "question": "Tu veux que l'IA réponde aux clients dans ton style. Le plus efficace pour commencer :",
+   "choix": [
+    "Trois bonnes réponses variées, sans données personnelles",
+    "Écrire « sois naturel » en majuscules",
+    "Dix fois le même exemple"
+   ],
+   "bonne": 0,
+   "explication": "Des exemples variés montrent le ton, la longueur et la structure. Dix exemples identiques poussent l'IA à copier un seul moule."
+  },
+  {
+   "question": "Qu'affiche ce code ?",
+   "code": "const client = { nom: \"Léa\", achats: 3 };\nclient.achats += 2;\nconsole.log(client.achats);",
+   "choix": [
+    "3",
+    "32",
+    "5"
+   ],
+   "bonne": 2,
+   "explication": "+= 2 ajoute 2 à la valeur déjà rangée dans achats : 3 + 2 = 5. Le résultat serait \"32\" si achats était un texte, écrit entre guillemets."
+  },
+  {
+   "question": "Dans l'édition du jour : quel est le point faible des commandes que X ouvre aux IA ?",
+   "choix": [
+    "Elles ne marchent qu'avec Grok",
+    "Les nouvelles campagnes dépensent aussitôt",
+    "Le guide ne décrit pas de confirmation pour modifier une campagne en ligne"
+   ],
+   "bonne": 2,
+   "explication": "Les nouvelles campagnes restent en brouillon. Mais pour celles qui tournent déjà, le guide ne décrit aucune étape de confirmation : commence en lecture seule."
+  }
+ ],
+ "wagons": {
+  "consigne": "Remets en ordre cette fonction Python. Elle nettoie une liste d'e-mails et supprime les doublons. Chaque ligne est traduite en français.",
+  "lignes": [
+   "def emails_propres(emails):",
+   "    propres = set()",
+   "    for email in emails:",
+   "        propres.add(email.strip().lower())",
+   "    return sorted(propres)"
+  ],
+  "sens": [
+   "On nomme la fonction : il lui faut une liste d'e-mails",
+   "On prépare un ensemble vide, qui refuse les doublons",
+   "Pour chaque e-mail de la liste…",
+   "…on enlève les espaces autour, on passe en minuscules et on le range",
+   "On rend les e-mails uniques, par ordre alphabétique"
+  ],
+  "ordres": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  ],
+  "melange": [
+   2,
+   4,
+   1,
+   0,
+   3
+  ],
+  "explication": "L'ensemble doit exister avant la boucle. Créé à l'intérieur, il serait vidé à chaque tour et il ne resterait que le dernier e-mail."
+ },
+ "defi": {
+  "titre": "Combien rapporte un abonné ?",
+  "consigne": "Écris une fonction qui estime la valeur d'un abonné. Exemple : 12 € de marge par mois et 10 % de départs par mois, cela fait 120 €. Arrondis à l'euro le plus proche. Si personne ne part, la durée est inconnue : renvoie null.",
+  "fonction": "valeurClient",
+  "depart": "function valeurClient(margeMensuelle, departs) {\n  // departs est un pourcentage : 10 veut dire 10 %\n  // Et si departs vaut 0 ? Et si le résultat n'est pas entier ?\n  return margeMensuelle / departs;\n}",
+  "tests": [
+   {
+    "entree": [
+     12,
+     10
+    ],
+    "attendu": 120
+   },
+   {
+    "entree": [
+     10,
+     3
+    ],
+    "attendu": 333
+   },
+   {
+    "entree": [
+     20,
+     0
+    ],
+    "attendu": null
+   }
+  ],
+  "indice": "Commence par : if (departs === 0) return null; puis multiplie la marge par 100, divise par departs et utilise Math.round.",
+  "prompt": "Je débute en code. Voici une fonction JavaScript valeurClient(margeMensuelle, departs), où departs est le pourcentage d'abonnés perdus chaque mois. Elle doit renvoyer null si departs vaut 0, sinon calculer margeMensuelle * 100 / departs et arrondir à l'euro le plus proche. Donne-moi la fonction complète, explique chaque ligne en français simple, puis montre-moi ce qui change si je passe de 10 % à 5 % de départs.",
+  "solution": "function valeurClient(margeMensuelle, departs) {\n  if (departs === 0) return null;\n  return Math.round(margeMensuelle * 100 / departs);\n}"
+ }
+}
